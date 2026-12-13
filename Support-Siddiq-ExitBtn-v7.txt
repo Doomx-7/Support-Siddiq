@@ -1,0 +1,3343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#050608" />
+  <title>Support Siddiq &amp; NEXA-OnyX — Global Support Hub</title>
+  <meta name="description" content="Hi, I'm Siddiq, a college student building NEXA-OnyX, my own AI from scratch. Support Google Play &amp; Apple App Store publishing, AI LLM research for humanity, and college studies globally via PayPal, UPI, and more." />
+  <meta property="og:title" content="Support Siddiq &amp; NEXA-OnyX — Launch My First AI App" />
+  <meta property="og:description" content="Global Support Hub for Siddiq &amp; NEXA-OnyX. Support via PayPal (USD/EUR/GBP), instant UPI (INR), and more." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --bg: #040507;
+      --surface: linear-gradient(160deg, rgba(255, 255, 255, 0.062) 0%, rgba(255, 255, 255, 0.02) 100%);
+      --surface-solid: rgba(255, 255, 255, 0.048);
+      --border: rgba(255, 255, 255, 0.1);
+      --border-top: rgba(255, 255, 255, 0.22);
+      --border-strong: rgba(255, 255, 255, 0.18);
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+      --accent: #6366f1;
+      --accent-soft: rgba(99, 102, 241, 0.18);
+      --emerald: #10b981;
+      --emerald-soft: rgba(16, 185, 129, 0.14);
+      --sky: #38bdf8;
+      --sky-soft: rgba(56, 189, 248, 0.15);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+      --radius-lg: 18px;
+      --radius-md: 13px;
+      --radius-sm: 10px;
+      /* Dynamic Robot Palette Variables */
+      --bot-glow: rgba(99, 102, 241, 0.42);
+      --bot-eye: #6ee7b7;
+      --bot-antenna: #6366f1;
+      --bot-ear: #312e81;
+      --bot-ear-stroke: #818cf8;
+      --bot-smile: #a5b4fc;
+      --bot-core: #38bdf8;
+      --bot-cheek: #fb7185;
+      --bot-flame: #38bdf8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(560px 320px at 50% -70px, rgba(99, 102, 241, 0.22), transparent 70%),
+        radial-gradient(420px 280px at 92% 18%, rgba(16, 185, 129, 0.12), transparent 70%),
+        radial-gradient(380px 260px at 8% 72%, rgba(56, 189, 248, 0.09), transparent 70%),
+        var(--bg);
+      padding: 10px 12px 34px;
+      line-height: 1.42;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 460px;
+      margin: 0 auto;
+      perspective: 900px;
+    }
+
+    /* Top Status Bar */
+    .badge-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 7px;
+      flex-wrap: wrap;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.055);
+      border: 1px solid var(--border);
+      border-top-color: var(--border-top);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+      font-size: 11.5px;
+      font-weight: 550;
+      color: #cbd5e1;
+      letter-spacing: 0.02em;
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 10px var(--emerald);
+      animation: pulse 2.2s infinite ease-in-out;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+
+    .mode-verified-tag {
+      font-size: 11px;
+      font-weight: 650;
+      color: var(--emerald);
+      background: var(--emerald-soft);
+      border: 1px solid rgba(16, 185, 129, 0.32);
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+      padding: 4.5px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+      transition: all 0.25s ease;
+    }
+
+    .mode-verified-tag.sky {
+      color: #7dd3fc;
+      background: var(--sky-soft);
+      border-color: rgba(56, 189, 248, 0.35);
+    }
+
+    .mode-verified-tag.amber {
+      color: #fcd34d;
+      background: var(--amber-soft);
+      border-color: rgba(245, 158, 11, 0.35);
+    }
+
+    /* Hero + Upgraded 3D Flying Character */
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .hero-copy {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .hero-app-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #c7d2fe;
+      background: rgba(99, 102, 241, 0.16);
+      border: 1px solid rgba(129, 140, 248, 0.34);
+      padding: 2.5px 8px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .hero h1 {
+      font-size: 21px;
+      font-weight: 780;
+      letter-spacing: -0.03em;
+      line-height: 1.16;
+      color: #ffffff;
+      margin-bottom: 4px;
+      text-shadow: 0 2px 14px rgba(99, 102, 241, 0.25);
+    }
+
+    .hero p {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    .hero p strong {
+      color: #e2e8f0;
+      font-weight: 650;
+    }
+
+    /* +20% Upgraded 3D Cute Flying Robot Mascot */
+    .mascot-wrap {
+      position: relative;
+      width: 82px;
+      height: 86px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .mascot-aura {
+      position: absolute;
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--bot-glow) 0%, transparent 72%);
+      opacity: 0.55;
+      pointer-events: none;
+      animation: auraBreath 3.2s ease-in-out infinite;
+      transition: background 0.35s ease;
+    }
+
+    @keyframes auraBreath {
+      0%, 100% { transform: scale(0.9); opacity: 0.45; }
+      50% { transform: scale(1.16); opacity: 0.78; }
+    }
+
+    .mascot-tap-hint {
+      position: absolute;
+      top: -5px;
+      right: -2px;
+      font-size: 9px;
+      font-weight: 750;
+      color: #ffffff;
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.92), rgba(236, 72, 153, 0.85));
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 1.5px 6px;
+      border-radius: 999px;
+      letter-spacing: 0.03em;
+      pointer-events: none;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.5);
+      animation: hintBob 2.6s ease-in-out infinite;
+      z-index: 5;
+    }
+
+    @keyframes hintBob {
+      0%, 100% { transform: translateY(0); opacity: 0.92; }
+      50% { transform: translateY(-3px); opacity: 1; }
+    }
+
+    .mascot-svg {
+      position: relative;
+      z-index: 2;
+      width: 80px;
+      height: 88px;
+      filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.65)) drop-shadow(0 0 20px var(--bot-glow));
+      animation: botFloat 3.1s ease-in-out infinite;
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), filter 0.3s ease;
+    }
+
+    .mascot-wrap:active .mascot-svg,
+    .mascot-wrap.excited .mascot-svg {
+      transform: scale(1.14) translateY(-6px) rotate(-5deg);
+      filter: drop-shadow(0 14px 20px rgba(0, 0, 0, 0.7)) drop-shadow(0 0 28px var(--bot-glow));
+    }
+
+    .mascot-shadow {
+      position: absolute;
+      bottom: 1px;
+      width: 46px;
+      height: 7px;
+      border-radius: 50%;
+      background: radial-gradient(closest-side, var(--bot-glow), transparent);
+      animation: shadowPulse 3.1s ease-in-out infinite;
+      transition: background 0.35s ease;
+    }
+
+    /* Robot internal micro-animations */
+    .bot-eye-open {
+      transform-origin: center;
+      animation: botBlink 4.6s infinite;
+    }
+    .bot-eye-happy {
+      opacity: 0;
+      transition: opacity 0.14s ease;
+    }
+    .mascot-wrap.excited .bot-eye-open { opacity: 0; }
+    .mascot-wrap.excited .bot-eye-happy { opacity: 1; }
+
+    .bot-arm-l {
+      transform-origin: 29px 74px;
+      animation: botWingL 2.8s ease-in-out infinite;
+    }
+    .bot-arm-r {
+      transform-origin: 67px 74px;
+      animation: botWingR 2.8s ease-in-out infinite;
+    }
+    .mascot-wrap.excited .bot-arm-l { animation: botCheerL 0.42s ease-in-out; }
+    .mascot-wrap.excited .bot-arm-r { animation: botCheerR 0.42s ease-in-out; }
+
+    @keyframes botWingL {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(10deg); }
+    }
+    @keyframes botWingR {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(-10deg); }
+    }
+    @keyframes botCheerL {
+      0%, 100% { transform: rotate(0deg); }
+      45% { transform: rotate(42deg); }
+    }
+    @keyframes botCheerR {
+      0%, 100% { transform: rotate(0deg); }
+      45% { transform: rotate(-42deg); }
+    }
+
+    .bot-thruster {
+      transform-origin: 48px 93px;
+      animation: thrusterFlicker 0.55s ease-in-out infinite alternate;
+    }
+    @keyframes thrusterFlicker {
+      0% { transform: scaleY(0.75) scaleX(0.92); opacity: 0.65; }
+      100% { transform: scaleY(1.22) scaleX(1.06); opacity: 1; }
+    }
+
+    .bot-orb-pulse {
+      transform-origin: 48px 9px;
+      animation: orbBeat 2.2s ease-in-out infinite;
+    }
+    @keyframes orbBeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.16); }
+    }
+
+    .bot-cheek {
+      opacity: 0.65;
+      transition: opacity 0.2s ease;
+    }
+    .mascot-wrap.excited .bot-cheek { opacity: 1; }
+
+    .bot-sparkle {
+      position: absolute;
+      pointer-events: none;
+      font-size: 13px;
+      font-weight: 700;
+      animation: sparklePop 0.78s ease-out forwards;
+      z-index: 20;
+    }
+
+    @keyframes sparklePop {
+      0% { opacity: 1; transform: translate(0, 0) scale(0.55) rotate(0deg); }
+      100% { opacity: 0; transform: translate(var(--tx), var(--ty)) scale(1.3) rotate(24deg); }
+    }
+
+    @keyframes botFloat {
+      0%, 100% { transform: translateY(0px) rotate(-1deg); }
+      50% { transform: translateY(-6.5px) rotate(2.2deg); }
+    }
+
+    @keyframes shadowPulse {
+      0%, 100% { transform: scale(1); opacity: 0.72; }
+      50% { transform: scale(0.72); opacity: 0.32; }
+    }
+
+    @keyframes botBlink {
+      0%, 44%, 48%, 100% { transform: scaleY(1); }
+      46% { transform: scaleY(0.10); }
+    }
+
+    /* 3D Liquid Glass Card */
+    .card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 1px solid var(--border-top);
+      border-radius: var(--radius-lg);
+      padding: 10px 12px;
+      margin-bottom: 7px;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow:
+        0 14px 30px rgba(0, 0, 0, 0.55),
+        0 3px 0 rgba(255, 255, 255, 0.03),
+        inset 0 1px 0 rgba(255, 255, 255, 0.14),
+        inset 0 -1px 0 rgba(0, 0, 0, 0.45);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .section-label {
+      font-size: 10.8px;
+      font-weight: 680;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-dim);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    /* Dual Console Goal Meters */
+    .meter-block { margin-bottom: 4px; }
+    .meter-block:last-of-type { margin-bottom: 0; }
+    .meter-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.12), transparent);
+      margin: 5px 0;
+    }
+
+    .goal-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 2px;
+      gap: 6px;
+    }
+
+    .goal-title-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 680;
+      color: #f1f5f9;
+    }
+
+    .goal-raised {
+      font-size: 14.5px;
+      font-weight: 740;
+      color: #fff;
+      letter-spacing: -0.02em;
+    }
+
+    .goal-raised span {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .goal-pct {
+      font-size: 11.5px;
+      font-weight: 680;
+      color: #a5b4fc;
+      white-space: nowrap;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.58);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.72);
+      overflow: hidden;
+      margin-bottom: 2px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #6366f1, #38bdf8, #10b981);
+      box-shadow: none;
+      transition: width 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .progress-fill.has-progress { box-shadow: 0 0 12px rgba(99, 102, 241, 0.65); }
+    .progress-fill.apple-fill { background: linear-gradient(90deg, #a855f7, #ec4899, #38bdf8); }
+    .progress-fill.llm-fill { background: linear-gradient(90deg, #10b981, #38bdf8, #818cf8); }
+
+    .goal-choice-note {
+      margin-top: 6px;
+      padding-top: 5px;
+      border-top: 1px dashed rgba(255, 255, 255, 0.1);
+      font-size: 10.9px;
+      color: var(--text-muted);
+      line-height: 1.35;
+    }
+
+    /* Compact LLM Mission Goal Card */
+    .llm-card {
+      padding: 9px 12px;
+      background: linear-gradient(155deg, rgba(16, 185, 129, 0.08) 0%, rgba(99, 102, 241, 0.06) 55%, rgba(255, 255, 255, 0.02) 100%);
+      border-color: rgba(16, 185, 129, 0.22);
+    }
+
+    .llm-mission-text {
+      font-size: 11.4px;
+      color: #cbd5e1;
+      line-height: 1.38;
+      margin-top: 4px;
+    }
+
+    .llm-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-top: 5px;
+    }
+
+    .llm-tag {
+      font-size: 10px;
+      font-weight: 620;
+      color: #a7f3d0;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.26);
+      padding: 2px 6.5px;
+      border-radius: 999px;
+    }
+
+    /* Universal 6-Method Hub Switcher (5 on Row 1 + 6th on Row 2, identical width & +8% comfort) */
+    .hub-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 7px;
+      flex-wrap: wrap;
+    }
+
+    .region-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 10px;
+      font-weight: 650;
+      color: #cbd5e1;
+      background: rgba(255, 255, 255, 0.065);
+      border: 1px solid var(--border);
+      padding: 3px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .method-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6.5px;
+    }
+
+    .method-tab {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5.5px;
+      padding: 10px 4px 9px;
+      min-height: 67px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.075) 0%, rgba(255, 255, 255, 0.02) 100%);
+      border: 1px solid var(--border);
+      border-top-color: rgba(255, 255, 255, 0.16);
+      color: #cbd5e1;
+      cursor: pointer;
+      box-shadow: 0 3px 0 rgba(0, 0, 0, 0.55);
+      transition: transform 0.12s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .method-tab:active {
+      transform: translateY(2px);
+      box-shadow: 0 1px 0 rgba(0, 0, 0, 0.55);
+    }
+
+    .method-tab.active {
+      background: linear-gradient(180deg, rgba(99, 102, 241, 0.28) 0%, rgba(56, 189, 248, 0.14) 100%);
+      border-color: rgba(129, 140, 248, 0.72);
+      color: #ffffff;
+      box-shadow: 0 3px 0 rgba(30, 27, 75, 0.9), 0 0 18px rgba(99, 102, 241, 0.26);
+    }
+
+    .method-tab.active[data-method="upi"] {
+      background: linear-gradient(180deg, rgba(16, 185, 129, 0.28) 0%, rgba(16, 185, 129, 0.11) 100%);
+      border-color: rgba(52, 211, 153, 0.7);
+      box-shadow: 0 3px 0 rgba(6, 78, 59, 0.9), 0 0 18px rgba(16, 185, 129, 0.24);
+    }
+
+    .method-tab.active[data-method="paypal"] {
+      background: linear-gradient(180deg, rgba(0, 156, 222, 0.28) 0%, rgba(0, 48, 135, 0.22) 100%);
+      border-color: rgba(56, 189, 248, 0.75);
+      box-shadow: 0 3px 0 rgba(12, 74, 110, 0.9), 0 0 18px rgba(56, 189, 248, 0.25);
+    }
+
+    .method-tab.active[data-method="bmc"] {
+      background: linear-gradient(180deg, rgba(255, 221, 0, 0.24) 0%, rgba(245, 158, 11, 0.12) 100%);
+      border-color: rgba(253, 224, 71, 0.72);
+      box-shadow: 0 3px 0 rgba(120, 53, 15, 0.9), 0 0 18px rgba(255, 221, 0, 0.22);
+    }
+
+    .method-icon {
+      width: 30px;
+      height: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .method-name {
+      font-size: 10.5px;
+      font-weight: 700;
+      line-height: 1.12;
+      text-align: center;
+    }
+
+    .method-dot {
+      position: absolute;
+      top: 5px;
+      right: 5px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+    }
+
+    .method-dot.live {
+      background: #10b981;
+      box-shadow: 0 0 7px #10b981;
+    }
+
+    .method-dot.soon {
+      background: #f59e0b;
+      opacity: 0.78;
+    }
+
+    /* Dedicated Mode Brand Header Banner (shown ONLY in standalone ?mode=paypal / ?mode=upi / etc.) */
+    .dedicated-banner {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 13px;
+      margin-bottom: 10px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, rgba(0, 156, 222, 0.18), rgba(99, 102, 241, 0.14));
+      border: 1px solid rgba(56, 189, 248, 0.42);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    }
+    .dedicated-banner.show { display: flex; }
+    .dedicated-banner.upi-theme {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.20), rgba(5, 150, 105, 0.10));
+      border-color: rgba(52, 211, 153, 0.44);
+    }
+    .dedicated-banner-l {
+      display: flex; align-items: center; gap: 10px; min-width: 0;
+    }
+    .dedicated-banner-title {
+      font-size: 13.5px; font-weight: 800; color: #ffffff; line-height: 1.18;
+    }
+    .dedicated-banner-sub {
+      font-size: 11px; color: #cbd5e1; margin-top: 2px;
+    }
+    .dedicated-hub-link {
+      font-size: 11px; font-weight: 700; color: #bae6fd;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 5.5px 9px; border-radius: 8px; cursor: pointer;
+      white-space: nowrap; text-decoration: none;
+    }
+
+    /* Currency Switcher */
+    .currency-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 9px;
+    }
+
+    .currency-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .curr-btn {
+      background: rgba(255, 255, 255, 0.055);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 10.8px;
+      font-weight: 680;
+      padding: 4px 7.5px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .curr-btn.active {
+      background: rgba(56, 189, 248, 0.2);
+      border-color: rgba(56, 189, 248, 0.55);
+      color: #ffffff;
+    }
+
+    .inr-lock-badge {
+      display: none;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 650;
+      color: #34d399;
+      background: var(--emerald-soft);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      padding: 3.5px 9px;
+      border-radius: 999px;
+    }
+
+    /* Amount Input */
+    .amount-box {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(0, 0, 0, 0.45);
+      border: 1px solid var(--border);
+      border-bottom-color: rgba(255, 255, 255, 0.14);
+      box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.65);
+      border-radius: var(--radius-md);
+      padding: 9px 13px;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      margin-bottom: 9px;
+    }
+
+    .amount-box:focus-within {
+      border-color: var(--accent);
+      box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.65), 0 0 0 3px var(--accent-soft);
+    }
+
+    .currency-symbol {
+      font-size: 21px;
+      font-weight: 720;
+      color: var(--text-muted);
+      user-select: none;
+      white-space: nowrap;
+    }
+
+    .amount-input {
+      width: 100%;
+      background: transparent;
+      border: none;
+      outline: none;
+      color: #ffffff;
+      font-size: 25px;
+      font-weight: 760;
+      letter-spacing: -0.02em;
+      font-variant-numeric: tabular-nums;
+      min-width: 0;
+    }
+
+    .amount-input::placeholder {
+      color: #334155;
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .clear-amt {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.05));
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: var(--text-muted);
+      font-size: 11px;
+      font-weight: 650;
+      padding: 4.5px 8px;
+      border-radius: 7px;
+      cursor: pointer;
+      white-space: nowrap;
+      box-shadow: 0 2px 0 rgba(0, 0, 0, 0.5);
+      transition: transform 0.12s, color 0.15s;
+    }
+    .clear-amt:active { transform: translateY(1.5px); }
+
+    /* Preset Pills */
+    .presets {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+      margin-bottom: 9px;
+    }
+
+    .preset-btn {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.085) 0%, rgba(255, 255, 255, 0.03) 100%);
+      border: 1px solid var(--border);
+      border-top-color: rgba(255, 255, 255, 0.18);
+      color: #e2e8f0;
+      border-radius: var(--radius-sm);
+      padding: 7px 3px;
+      font-size: 12px;
+      font-weight: 650;
+      cursor: pointer;
+      box-shadow: 0 3px 0 rgba(0, 0, 0, 0.55), 0 4px 10px rgba(0, 0, 0, 0.3);
+      transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.16s ease;
+      white-space: nowrap;
+    }
+    .preset-btn:active { transform: translateY(2px); box-shadow: 0 1px 0 rgba(0, 0, 0, 0.55); }
+    .preset-btn.active {
+      background: linear-gradient(180deg, #ffffff 0%, #e2e8f0 100%);
+      color: #050608;
+      border-color: #ffffff;
+      box-shadow: 0 3px 0 #94a3b8, 0 5px 16px rgba(255, 255, 255, 0.22);
+    }
+
+    /* Optional Note */
+    .note-input {
+      width: 100%;
+      background: rgba(0, 0, 0, 0.32);
+      border: 1px solid var(--border);
+      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.5);
+      border-radius: var(--radius-sm);
+      padding: 8.5px 11px;
+      color: #e2e8f0;
+      font-size: 12.5px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .note-input:focus { border-color: var(--border-strong); }
+    .note-input::placeholder { color: var(--text-dim); }
+
+    /* Method Panels */
+    .method-panel { display: none; }
+    .method-panel.active { display: block; animation: fadeSlide 0.24s ease; }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* UPI / PayPal Buttons Grid */
+    .upi-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .upi-btn {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9.5px 10px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.025) 100%);
+      border: 1px solid var(--border);
+      border-top-color: rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 3px 0 rgba(0, 0, 0, 0.6), 0 6px 14px rgba(0, 0, 0, 0.35);
+      transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.18s ease;
+    }
+    .upi-btn:hover { border-color: var(--border-strong); }
+    .upi-btn:active { transform: translateY(2.5px); box-shadow: 0 1px 0 rgba(0, 0, 0, 0.6); }
+
+    .upi-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 2px 6px rgba(0, 0, 0, 0.4);
+    }
+
+    .upi-meta {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+      line-height: 1.18;
+      min-width: 0;
+    }
+
+    .upi-name { font-size: 12.6px; font-weight: 650; color: #fff; }
+    .upi-sub { font-size: 10.4px; color: var(--text-dim); margin-top: 1px; }
+
+    .upi-any-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 10.5px 12px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.34), rgba(16, 185, 129, 0.24));
+      border: 1px solid rgba(129, 140, 248, 0.44);
+      border-top-color: rgba(199, 210, 254, 0.45);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 680;
+      cursor: pointer;
+      box-shadow: 0 3px 0 rgba(30, 27, 75, 0.85), 0 8px 18px rgba(99, 102, 241, 0.2);
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+      text-decoration: none;
+    }
+    .upi-any-btn:active { transform: translateY(2.5px); box-shadow: 0 1px 0 rgba(30, 27, 75, 0.85); }
+
+    .paypal-launch-btn {
+      background: linear-gradient(135deg, #0070ba 0%, #009cde 100%);
+      border-color: rgba(125, 211, 252, 0.55);
+      box-shadow: 0 3px 0 #003087, 0 8px 20px rgba(0, 156, 222, 0.28);
+    }
+    .paypal-launch-btn:active { box-shadow: 0 1px 0 #003087; }
+
+    /* Official Handle Bar */
+    .handle-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: rgba(0, 0, 0, 0.42);
+      border: 1px solid var(--border);
+      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.55);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+      margin-bottom: 9px;
+    }
+
+    .handle-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.4px;
+      color: #7dd3fc;
+      text-decoration: none;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-weight: 650;
+    }
+    .handle-link:hover { text-decoration: underline; }
+
+    /* QR Section */
+    .qr-card { text-align: center; }
+    .qr-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      text-align: left;
+    }
+    .qr-title { font-size: 14px; font-weight: 660; color: #fff; }
+    .qr-live-badge {
+      font-size: 11.2px;
+      font-weight: 650;
+      color: #c7d2fe;
+      background: var(--accent-soft);
+      border: 1px solid rgba(99, 102, 241, 0.35);
+      padding: 3.5px 9px;
+      border-radius: 999px;
+    }
+    .qr-stage {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
+      padding: 12px 12px 9px;
+      border-radius: 15px;
+      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.6), 0 4px 0 #cbd5e1, 0 0 0 1px rgba(255, 255, 255, 0.35);
+      margin-bottom: 12px;
+    }
+    #qrCanvas { display: block; width: 170px; height: 170px; image-rendering: pixelated; }
+    .qr-caption { margin-top: 7px; font-size: 11px; font-weight: 700; color: #0f172a; letter-spacing: 0.01em; }
+
+    .upi-id-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: rgba(0, 0, 0, 0.42);
+      border: 1px solid var(--border);
+      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.55);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+      margin-bottom: 9px;
+    }
+    .upi-id-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.4px;
+      color: #e2e8f0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .copy-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.06));
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #fff;
+      font-size: 11.3px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 7px;
+      cursor: pointer;
+      flex-shrink: 0;
+      box-shadow: 0 2px 0 rgba(0, 0, 0, 0.55);
+      transition: transform 0.12s, background 0.15s;
+    }
+    .copy-pill:active { transform: translateY(1.5px); }
+    .copy-pill.copied {
+      background: var(--emerald-soft);
+      border-color: rgba(16, 185, 129, 0.45);
+      color: #34d399;
+    }
+
+    .qr-actions {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9.5px 10px;
+      border-radius: var(--radius-sm);
+      background: linear-gradient(180deg, #ffffff 0%, #e2e8f0 100%);
+      color: #050608;
+      border: 1px solid #ffffff;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 3px 0 #94a3b8, 0 6px 14px rgba(255, 255, 255, 0.14);
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+      text-decoration: none;
+    }
+    .btn-primary:active { transform: translateY(2px); box-shadow: 0 1px 0 #94a3b8; }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9.5px 10px;
+      border-radius: var(--radius-sm);
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0.03) 100%);
+      color: #e2e8f0;
+      border: 1px solid var(--border-strong);
+      font-size: 12.5px;
+      font-weight: 650;
+      cursor: pointer;
+      box-shadow: 0 3px 0 rgba(0, 0, 0, 0.6);
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+      text-decoration: none;
+    }
+    .btn-secondary:active { transform: translateY(2px); box-shadow: 0 1px 0 rgba(0, 0, 0, 0.6); }
+
+    .qr-helper { font-size: 11.4px; color: var(--text-dim); line-height: 1.44; }
+
+    /* Placeholder / Activating Soon Panel */
+    .soon-box { text-align: center; padding: 8px 4px 4px; }
+    .soon-logo-circle {
+      width: 56px;
+      height: 56px;
+      border-radius: 15px;
+      margin: 0 auto 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+    }
+    .soon-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #fcd34d;
+      background: var(--amber-soft);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      padding: 3.5px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .soon-box h3 { font-size: 15.5px; font-weight: 720; color: #ffffff; margin-bottom: 5px; }
+    .soon-box p { font-size: 12.3px; color: var(--text-muted); margin-bottom: 12px; line-height: 1.46; }
+    .soon-fallback-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .soon-fallback-row.single-col { grid-template-columns: 1fr; }
+
+    /* Breakdown Card */
+    .breakdown-list { list-style: none; display: flex; flex-direction: column; gap: 9px; }
+    .breakdown-item { display: flex; align-items: flex-start; gap: 9px; }
+    .b-dot {
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.02));
+      border: 1px solid var(--border);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+      color: #a5b4fc;
+    }
+    .b-text strong { display: block; font-size: 12.8px; font-weight: 660; color: #f1f5f9; }
+    .b-text span { font-size: 11.8px; color: var(--text-muted); }
+
+    /* Bottom Alternatives Card (Dynamic per Mode: PayPal-only for UPI; International 4-grid for PayPal/Intl!) */
+    .alt-card {
+      margin-bottom: 14px;
+    }
+    .alt-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .alt-grid.single {
+      grid-template-columns: 1fr;
+    }
+    .alt-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 9px 10px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.075) 0%, rgba(255, 255, 255, 0.02) 100%);
+      border: 1px solid var(--border);
+      border-top-color: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      cursor: pointer;
+      text-align: left;
+      box-shadow: 0 3px 0 rgba(0, 0, 0, 0.55);
+      transition: transform 0.12s ease, border-color 0.18s ease;
+    }
+    .alt-item:active { transform: translateY(2px); box-shadow: 0 1px 0 rgba(0, 0, 0, 0.55); }
+    .alt-item-l { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .alt-item-ico { width: 26px; height: 26px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+    .alt-item-name { font-size: 12px; font-weight: 700; color: #f8fafc; line-height: 1.15; }
+    .alt-item-sub { font-size: 10px; color: var(--text-muted); margin-top: 1px; }
+    .alt-pill {
+      font-size: 9.5px; font-weight: 800; padding: 2.5px 6.5px; border-radius: 999px; flex-shrink: 0;
+    }
+    .alt-pill.live { background: rgba(16, 185, 129, 0.18); color: #34d399; border: 1px solid rgba(52, 211, 153, 0.36); }
+    .alt-pill.soon { background: rgba(245, 158, 11, 0.15); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.32); }
+
+    /* Non-India Accidental UPI Tap Confirmation Modal */
+    .upi-warn-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 1200;
+      background: rgba(2, 4, 12, 0.82);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .upi-warn-overlay.open { display: flex; }
+    .upi-warn-box {
+      width: 100%;
+      max-width: 390px;
+      border-radius: 20px;
+      background: linear-gradient(175deg, #131930 0%, #090c18 100%);
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      padding: 18px 16px 16px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+      animation: fadeSlide 0.22s ease;
+    }
+    .upi-warn-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;
+      color: #fcd34d; background: rgba(245, 158, 11, 0.16);
+      border: 1px solid rgba(245, 158, 11, 0.36);
+      padding: 3.5px 9px; border-radius: 999px; margin-bottom: 10px;
+    }
+    .upi-warn-box h3 {
+      font-size: 16px; font-weight: 800; color: #ffffff; margin-bottom: 7px; line-height: 1.25;
+    }
+    .upi-warn-box p {
+      font-size: 12.6px; color: #cbd5e1; line-height: 1.5; margin-bottom: 14px;
+    }
+    .upi-warn-actions {
+      display: flex; flex-direction: column; gap: 8px;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 2px 6px 0;
+      font-size: 11.4px;
+      color: var(--text-dim);
+      line-height: 1.5;
+    }
+
+    .footer .shield {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: #94a3b8;
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 20px;
+      transform: translateX(-50%) translateY(90px);
+      background: #0f172a;
+      color: #f8fafc;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 10px 15px;
+      border-radius: 12px;
+      font-size: 12.5px;
+      font-weight: 560;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
+      z-index: 999;
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s;
+      max-width: 90vw;
+      text-align: center;
+    }
+    .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
+
+    @media (max-width: 370px) {
+      .method-grid { gap: 4.5px; }
+      .method-tab { min-height: 62px; padding: 8px 3px; }
+      .method-name { font-size: 9.6px; }
+      .presets { gap: 4px; }
+      .preset-btn { font-size: 11px; }
+    }
+
+    /* Cute Red Shining Exit Button */
+    .exit-btn-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 14px;
+      padding-bottom: 4px;
+    }
+
+    .exit-btn {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 8.5px 22px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #ff4d6d 0%, #ef4444 48%, #dc2626 100%);
+      border: 1px solid rgba(255, 180, 190, 0.52);
+      border-top-color: rgba(255, 228, 232, 0.78);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 12.6px;
+      font-weight: 760;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+      user-select: none;
+      text-shadow: 0 1px 4px rgba(127, 29, 29, 0.65);
+      box-shadow:
+        0 4px 0 #991b1b,
+        0 8px 22px rgba(239, 68, 68, 0.48),
+        0 0 18px rgba(255, 77, 109, 0.36),
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.45);
+      transition: transform 0.14s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.16s ease, filter 0.16s ease;
+      animation: exitRedGlow 2.6s ease-in-out infinite;
+    }
+
+    .exit-btn::before {
+      content: "";
+      position: absolute;
+      top: -25%;
+      left: -65%;
+      width: 46%;
+      height: 150%;
+      background: linear-gradient(105deg, transparent 0%, rgba(255, 255, 255, 0.58) 50%, transparent 100%);
+      transform: skewX(-24deg);
+      pointer-events: none;
+      animation: exitShineSweep 2.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+
+    .exit-btn::after {
+      content: "";
+      position: absolute;
+      inset: 1px 6px auto 6px;
+      height: 44%;
+      border-radius: 999px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.34) 0%, rgba(255, 255, 255, 0) 100%);
+      pointer-events: none;
+    }
+
+    .exit-btn-ico {
+      width: 19px;
+      height: 19px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.36);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+      transition: transform 0.2s ease;
+    }
+
+    .exit-btn:hover {
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+    }
+
+    .exit-btn:hover .exit-btn-ico {
+      transform: rotate(90deg);
+    }
+
+    .exit-btn:active,
+    .exit-btn.tapped {
+      transform: translateY(3px) scale(0.95);
+      filter: brightness(1.14);
+      box-shadow:
+        0 1px 0 #991b1b,
+        0 3px 16px rgba(239, 68, 68, 0.72),
+        0 0 26px rgba(255, 77, 109, 0.65),
+        inset 0 1px 0 rgba(255, 255, 255, 0.5);
+    }
+
+    .exit-tap-ripple {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.55);
+      transform: scale(0);
+      pointer-events: none;
+      animation: exitRippleAnim 0.45s ease-out forwards;
+    }
+
+    @keyframes exitShineSweep {
+      0% { left: -68%; opacity: 0; }
+      14% { opacity: 1; }
+      46% { left: 128%; opacity: 1; }
+      52%, 100% { left: 128%; opacity: 0; }
+    }
+
+    @keyframes exitRedGlow {
+      0%, 100% {
+        box-shadow:
+          0 4px 0 #991b1b,
+          0 8px 20px rgba(239, 68, 68, 0.44),
+          0 0 14px rgba(255, 77, 109, 0.30),
+          inset 0 1.5px 0 rgba(255, 255, 255, 0.45);
+      }
+      50% {
+        box-shadow:
+          0 4px 0 #991b1b,
+          0 10px 26px rgba(239, 68, 68, 0.68),
+          0 0 26px rgba(255, 77, 109, 0.58),
+          inset 0 1.5px 0 rgba(255, 255, 255, 0.55);
+      }
+    }
+
+    @keyframes exitRippleAnim {
+      to { transform: scale(3.2); opacity: 0; }
+    }
+
+    body.page-closing .container {
+      opacity: 0;
+      transform: scale(0.96) translateY(10px);
+      transition: opacity 0.24s ease, transform 0.24s ease;
+      pointer-events: none;
+    }
+
+    .exit-closed-screen {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 1500;
+      background:
+        radial-gradient(460px 280px at 50% 35%, rgba(239, 68, 68, 0.16), transparent 72%),
+        #040507;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+      animation: fadeSlide 0.24s ease;
+    }
+
+    .exit-closed-screen.open {
+      display: flex;
+    }
+
+    .exit-closed-card {
+      width: 100%;
+      max-width: 330px;
+      border-radius: 20px;
+      background: linear-gradient(160deg, rgba(255, 255, 255, 0.065), rgba(255, 255, 255, 0.02));
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 22px 18px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.78), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    }
+
+    .exit-closed-orb {
+      width: 48px;
+      height: 48px;
+      margin: 0 auto 12px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ff4d6d, #dc2626);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 24px rgba(239, 68, 68, 0.55), inset 0 1.5px 0 rgba(255, 255, 255, 0.45);
+    }
+
+    .exit-closed-card h3 {
+      font-size: 16px;
+      font-weight: 760;
+      color: #ffffff;
+      margin-bottom: 5px;
+    }
+
+    .exit-closed-card p {
+      font-size: 12.2px;
+      color: var(--text-muted);
+      line-height: 1.48;
+      margin-bottom: 14px;
+    }
+
+  </style>
+</head>
+<body>
+  <main class="container">
+    <!-- Top Bar -->
+    <div class="badge-row">
+      <div class="status-pill">
+        <span class="pulse-dot"></span>
+        <span>Siddiq · College Student</span>
+      </div>
+      <div class="mode-verified-tag" id="topModeBadge">Global Support Hub</div>
+    </div>
+
+    <!-- Hero + +20% Upgraded Interactive 3D Color-Changing Sound Flying Robot -->
+    <header class="hero">
+      <div class="hero-copy">
+        <div class="hero-app-pill">NEXA-OnyX · AI Project</div>
+        <h1>Help me publish my first AI app</h1>
+        <p>Hi, I'm <strong>Siddiq</strong>, a college student building <strong>NEXA-OnyX</strong> from scratch. Your support helps cover <strong>Google Play &amp; App Store registration</strong>, my <strong>AI LLM research</strong>, and my <strong>college studies</strong>.</p>
+      </div>
+
+      <!-- 3D Glossy AI Companion Robot (Tap for 18 cute voices, 10 color themes, blush, cheering wings & thruster!) -->
+      <div class="mascot-wrap" id="mascot" role="button" tabindex="0" aria-label="Tap robot for cute sounds and colors" title="Tap me for cute voices & colors!">
+        <div class="mascot-aura"></div>
+        <span class="mascot-tap-hint">Tap!</span>
+        <div class="mascot-shadow"></div>
+        <svg class="mascot-svg" id="mascotSvg" viewBox="0 0 96 108" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <radialGradient id="head3d" cx="32%" cy="24%" r="76%">
+              <stop id="gHead0" offset="0%" stop-color="#3b4263"/>
+              <stop id="gHead1" offset="48%" stop-color="#171b2c"/>
+              <stop id="gHead2" offset="100%" stop-color="#090b13"/>
+            </radialGradient>
+            <linearGradient id="visor3d" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#0b1020"/>
+              <stop offset="100%" stop-color="#161f3d"/>
+            </linearGradient>
+            <radialGradient id="orbGlow" cx="35%" cy="30%" r="70%">
+              <stop id="gOrb0" offset="0%" stop-color="#6ee7b7"/>
+              <stop id="gOrb1" offset="55%" stop-color="#10b981"/>
+              <stop id="gOrb2" offset="100%" stop-color="#047857"/>
+            </radialGradient>
+            <linearGradient id="body3d" x1="20%" y1="0%" x2="80%" y2="100%">
+              <stop id="gBody0" offset="0%" stop-color="#4f46e5"/>
+              <stop id="gBody1" offset="55%" stop-color="#312e81"/>
+              <stop id="gBody2" offset="100%" stop-color="#111322"/>
+            </linearGradient>
+            <linearGradient id="gloss" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.52"/>
+              <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="thrusterGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+              <stop id="gFlame0" offset="0%" stop-color="#ffffff"/>
+              <stop id="gFlame1" offset="48%" stop-color="#38bdf8"/>
+              <stop id="gFlame2" offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Hover Jetpack Thruster Glow -->
+          <path class="bot-thruster" d="M41 92 Q48 107 55 92 Z" fill="url(#thrusterGrad)"/>
+
+          <!-- Cute Floating Mini Arms / Wings -->
+          <rect class="bot-arm-l" id="botArmL" x="19" y="72" width="8.5" height="16" rx="4.2" fill="url(#body3d)" stroke="rgba(255,255,255,0.24)" stroke-width="1"/>
+          <rect class="bot-arm-r" id="botArmR" x="68.5" y="72" width="8.5" height="16" rx="4.2" fill="url(#body3d)" stroke="rgba(255,255,255,0.24)" stroke-width="1"/>
+
+          <!-- Antenna -->
+          <line id="botAntenna" x1="48" y1="12" x2="48" y2="23" stroke="#6366f1" stroke-width="3" stroke-linecap="round"/>
+          <g class="bot-orb-pulse">
+            <circle cx="48" cy="9" r="5.8" fill="url(#orbGlow)"/>
+            <circle cx="46.4" cy="7.3" r="1.7" fill="#ffffff" fill-opacity="0.85"/>
+          </g>
+
+          <!-- Floating Side Ears -->
+          <rect id="botEarL" x="7" y="37" width="8" height="17" rx="4" fill="#312e81" stroke="#818cf8" stroke-width="1.1"/>
+          <rect id="botEarR" x="81" y="37" width="8" height="17" rx="4" fill="#312e81" stroke="#818cf8" stroke-width="1.1"/>
+
+          <!-- 3D Rounded Head -->
+          <rect x="14" y="21" width="68" height="47" rx="22" fill="url(#head3d)" stroke="rgba(255,255,255,0.24)" stroke-width="1.4"/>
+          <ellipse cx="48" cy="29" rx="23" ry="5.5" fill="url(#gloss)"/>
+
+          <!-- Face Visor -->
+          <rect id="botVisor" x="22" y="32" width="52" height="27" rx="12" fill="url(#visor3d)" stroke="rgba(129,140,248,0.48)" stroke-width="1.2"/>
+
+          <!-- Normal Blinking Eyes -->
+          <g class="bot-eye-open">
+            <rect id="botEyeL" x="31" y="39.5" width="9" height="11.5" rx="4.5" fill="#6ee7b7"/>
+            <circle cx="33.8" cy="42.6" r="1.9" fill="#ffffff"/>
+            <circle cx="37.2" cy="47.5" r="0.9" fill="#ffffff" fill-opacity="0.7"/>
+          </g>
+          <g class="bot-eye-open">
+            <rect id="botEyeR" x="56" y="39.5" width="9" height="11.5" rx="4.5" fill="#6ee7b7"/>
+            <circle cx="58.8" cy="42.6" r="1.9" fill="#ffffff"/>
+            <circle cx="62.2" cy="47.5" r="0.9" fill="#ffffff" fill-opacity="0.7"/>
+          </g>
+
+          <!-- Happy Curved Eyes (^ ^) on Tap -->
+          <g class="bot-eye-happy">
+            <path id="botHappyL" d="M30.5 46.5 Q35.5 39.5 40.5 46.5" stroke="#6ee7b7" stroke-width="3" stroke-linecap="round" fill="none"/>
+            <path id="botHappyR" d="M55.5 46.5 Q60.5 39.5 65.5 46.5" stroke="#6ee7b7" stroke-width="3" stroke-linecap="round" fill="none"/>
+          </g>
+
+          <!-- Cute Glowing Blush Cheeks -->
+          <ellipse class="bot-cheek" id="botCheekL" cx="28.5" cy="51.5" rx="3.4" ry="1.9" fill="#fb7185"/>
+          <ellipse class="bot-cheek" id="botCheekR" cx="67.5" cy="51.5" rx="3.4" ry="1.9" fill="#fb7185"/>
+
+          <!-- Cute Smile -->
+          <path id="botSmile" d="M43 52.5C44.8 54.8 51.2 54.8 53 52.5" stroke="#a5b4fc" stroke-width="2.1" stroke-linecap="round"/>
+
+          <!-- Mini 3D Hover Body -->
+          <path d="M30 72C30 69.5 32 68 34.5 68H61.5C64 68 66 69.5 66 72L62.5 87C61.8 90.2 59 92.5 55.6 92.5H40.4C37 92.5 34.2 90.2 33.5 87L30 72Z" fill="url(#body3d)" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+          <!-- Chest Core Glow -->
+          <circle id="botCore" cx="48" cy="80" r="4.5" fill="#38bdf8"/>
+          <circle cx="48" cy="80" r="2.1" fill="#ffffff"/>
+        </svg>
+      </div>
+    </header>
+
+    <!-- Achievement Box 1: Play Store + App Store Console Registration -->
+    <section class="card" aria-label="Store Console Registration Goals">
+      <div class="section-label">
+        <span>Milestone 1 · Play Store &amp; App Store Console</span>
+        <span style="color:#94a3b8; text-transform:none; letter-spacing:0; font-weight:500;">Live Meters</span>
+      </div>
+
+      <div class="meter-block">
+        <div class="goal-top">
+          <div class="goal-title-row">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><polygon points="4 2 20 12 4 22 4 2" fill="#34d399"/></svg>
+            <span>Google Play Store</span>
+          </div>
+          <div class="goal-pct" id="playPctText">0% funded</div>
+        </div>
+        <div class="goal-top" style="margin-bottom:3px;">
+          <div class="goal-raised" id="playRaisedText">$0 <span>of $25</span></div>
+          <div style="font-size:11px; color:var(--text-dim);" id="playLeftText">$25 to go</div>
+        </div>
+        <div class="progress-track"><div class="progress-fill" id="playFill"></div></div>
+      </div>
+
+      <div class="meter-divider"></div>
+
+      <div class="meter-block">
+        <div class="goal-top">
+          <div class="goal-title-row">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="#e2e8f0"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg>
+            <span>Apple App Store</span>
+          </div>
+          <div class="goal-pct" id="applePctText" style="color:#f0abfc;">0% funded</div>
+        </div>
+        <div class="goal-top" style="margin-bottom:3px;">
+          <div class="goal-raised" id="appleRaisedText">$0 <span>of $100</span></div>
+          <div style="font-size:11px; color:var(--text-dim);" id="appleLeftText">$100 to go</div>
+        </div>
+        <div class="progress-track"><div class="progress-fill apple-fill" id="appleFill"></div></div>
+      </div>
+
+      <p class="goal-choice-note">
+        Every contribution goes directly toward launching <strong>NEXA-OnyX</strong> on Google Play &amp; Apple App Store — no split needed, I allocate it where it's needed first.
+      </p>
+    </section>
+
+    <!-- Achievement Box 2: AI LLM Building Bar ($10,000 Goal) -->
+    <section class="card llm-card" aria-label="AI LLM Research Goal">
+      <div class="goal-top" style="margin-bottom:2px;">
+        <div class="goal-title-row">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span>Milestone 2 · AI LLM Building</span>
+        </div>
+        <div class="goal-pct" id="llmPctText" style="color:#6ee7b7;">0% funded</div>
+      </div>
+      <div class="goal-top" style="margin-bottom:3px;">
+        <div class="goal-raised" id="llmRaisedText">$0 <span>of $10,000</span></div>
+        <div style="font-size:11px; color:var(--text-dim);" id="llmLeftText">$10K goal</div>
+      </div>
+      <div class="progress-track"><div class="progress-fill llm-fill" id="llmFill"></div></div>
+      <p class="llm-mission-text">
+        My primary long-term goal: building an open, ethical AI LLM designed to <strong>save humanity</strong>, advance <strong>cancer &amp; biological research</strong>, accelerate <strong>science</strong>, and <strong>protect nature &amp; our environment</strong> alongside humans.
+      </p>
+      <div class="llm-tags">
+        <span class="llm-tag">Cancer &amp; Bio Research</span>
+        <span class="llm-tag">Science &amp; Humanity</span>
+        <span class="llm-tag">Protect Nature</span>
+      </div>
+    </section>
+
+    <!-- Dedicated Mode Banner (Shown ONLY when opened via ?mode=upi / ?mode=paypal / ?mode=wise / etc.) -->
+    <div class="dedicated-banner" id="dedicatedBanner">
+      <div class="dedicated-banner-l">
+        <div id="dedicatedBannerIcon"></div>
+        <div>
+          <div class="dedicated-banner-title" id="dedicatedBannerTitle">PayPal Support</div>
+          <div class="dedicated-banner-sub" id="dedicatedBannerSub">Dedicated checkout mode</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Universal 6-Method Support Hub Selector (ONLY shown in Universal Mode!) -->
+    <section class="card" id="universalSwitcherCard" aria-label="Choose Payment Method">
+      <div class="hub-banner">
+        <div class="section-label" style="margin-bottom:0;">
+          <span>Choose Support Method</span>
+        </div>
+        <div class="region-badge" id="regionBadge">Global · USD/EUR/GBP/INR</div>
+      </div>
+
+      <!-- Dynamically ordered per user's region! 5 on Row 1 + 6th (Buy Me a Coffee) on Row 2 -->
+      <div class="method-grid" id="methodGrid" role="tablist" aria-label="Payment Methods"></div>
+    </section>
+
+    <!-- Amount, Currency & Rotating Note Card -->
+    <section class="card" aria-label="Choose Amount">
+      <div class="section-label" style="margin-bottom:7px;">
+        <span>Choose Support Amount</span>
+        <span class="inr-lock-badge" id="inrLockBadge">UPI Locked · INR (₹)</span>
+      </div>
+
+      <div class="currency-bar" id="currencySwitcherWrap">
+        <div class="currency-pills" id="currencyPills" role="group" aria-label="Select Currency">
+          <button type="button" class="curr-btn" data-curr="USD">$ USD</button>
+          <button type="button" class="curr-btn" data-curr="EUR">€ EUR</button>
+          <button type="button" class="curr-btn" data-curr="GBP">£ GBP</button>
+          <button type="button" class="curr-btn" data-curr="CAD">C$ CAD</button>
+          <button type="button" class="curr-btn" data-curr="AUD">A$ AUD</button>
+          <button type="button" class="curr-btn" data-curr="JPY">¥ JPY</button>
+          <button type="button" class="curr-btn" data-curr="SGD">S$ SGD</button>
+        </div>
+      </div>
+
+      <div class="amount-box">
+        <span class="currency-symbol" id="currencySymbol">$</span>
+        <input
+          id="amountInput"
+          class="amount-input"
+          type="number"
+          inputmode="decimal"
+          min="1"
+          max="100000"
+          value="10"
+          placeholder="Any"
+          aria-label="Donation amount"
+        />
+        <button type="button" class="clear-amt" id="clearAmtBtn" title="Let supporter choose any amount">Any</button>
+      </div>
+
+      <div class="presets" id="presetGroup"></div>
+
+      <input
+        id="noteInput"
+        class="note-input"
+        type="text"
+        maxlength="48"
+        placeholder="Add an optional note (e.g. Good luck with the launch!)"
+        aria-label="Optional payment note"
+      />
+    </section>
+
+    <!-- ============================================================
+         PANEL 1: PAYPAL (LIVE GLOBAL)
+         ============================================================ -->
+    <div class="method-panel" id="panel-paypal">
+      <section class="card" aria-label="Pay with PayPal">
+        <div class="section-label">
+          <span id="paypalRegionHeading">Instant Global PayPal &amp; Cards</span>
+          <span style="color:#38bdf8; text-transform:none; letter-spacing:0; font-weight:600;">LIVE</span>
+        </div>
+
+        <div class="upi-grid" id="paypalQuickGrid"></div>
+
+        <button type="button" class="upi-any-btn paypal-launch-btn" id="paypalPrimaryBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106z"/>
+          </svg>
+          <span id="paypalPrimaryLabel">Continue to PayPal ($10 USD)</span>
+        </button>
+      </section>
+
+      <section class="card" aria-label="Official PayPal Link">
+        <div class="qr-header" style="margin-bottom:8px;">
+          <div>
+            <div class="qr-title">Official PayPal Handle</div>
+            <div style="font-size:11.5px; color:var(--text-muted);">Tap link directly or copy for your computer</div>
+          </div>
+          <div class="qr-live-badge" id="paypalAmountBadge">$10 USD</div>
+        </div>
+
+        <div class="handle-bar">
+          <a href="https://paypal.me/SiddiqX7" target="_blank" rel="noopener noreferrer" class="handle-link" id="paypalDirectHandle">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            <span id="paypalHandleText">paypal.me/SiddiqX7/10USD</span>
+          </a>
+          <button type="button" class="copy-pill" id="copyPaypalBtn">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span id="copyPaypalText">Copy Link</span>
+          </button>
+        </div>
+
+        <div class="qr-actions">
+          <button type="button" class="btn-primary" id="openPaypalNewTabBtn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            <span>Open PayPal Now</span>
+          </button>
+          <button type="button" class="btn-secondary" id="sharePaypalBtn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+            <span>Share Link</span>
+          </button>
+        </div>
+
+        <p class="qr-helper">
+          Official username: <strong style="color:#e2e8f0;">@SiddiqX7</strong> · Works with PayPal balance, Visa, Mastercard, Apple Pay &amp; bank cards worldwide.
+        </p>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         PANEL 2: UPI / INR (LIVE — 100% STANDALONE ENGINE & QR)
+         ============================================================ -->
+    <div class="method-panel" id="panel-upi">
+      <section class="card" aria-label="Pay with UPI App">
+        <div class="section-label">
+          <span>Instant Pay via UPI App</span>
+          <span style="color:#10b981; text-transform:none; letter-spacing:0; font-weight:500;">1-Tap Launch</span>
+        </div>
+
+        <div class="upi-grid">
+          <button type="button" class="upi-btn" data-app="gpay">
+            <span class="upi-icon" style="background: rgba(66,133,244,0.16); border: 1px solid rgba(66,133,244,0.32);">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                <path d="M21.8 12.2c0-.7-.1-1.4-.2-2H12v3.9h5.5c-.2 1.3-1 2.4-2.1 3.1v2.6h3.4c2-1.8 3-4.6 3-7.6z" fill="#4285F4"/>
+                <path d="M12 22c2.8 0 5.1-.9 6.8-2.5l-3.4-2.6c-.9.6-2.1 1-3.4 1-2.6 0-4.9-1.8-5.7-4.2H2.8v2.7C4.5 19.7 8 22 12 22z" fill="#34A853"/>
+                <path d="M6.3 13.7c-.2-.6-.3-1.2-.3-1.7s.1-1.1.3-1.7V7.6H2.8C2.1 9 1.7 10.4 1.7 12s.4 3 1.1 4.4l3.5-2.7z" fill="#FBBC05"/>
+                <path d="M12 6.1c1.5 0 2.9.5 3.9 1.5l2.9-2.9C17.1 3.1 14.8 2 12 2 8 2 4.5 4.3 2.8 7.6l3.5 2.7C7.1 7.9 9.4 6.1 12 6.1z" fill="#EA4335"/>
+              </svg>
+            </span>
+            <span class="upi-meta"><span class="upi-name">Google Pay</span><span class="upi-sub">GPay UPI</span></span>
+          </button>
+
+          <button type="button" class="upi-btn" data-app="phonepe">
+            <span class="upi-icon" style="background: rgba(103,57,183,0.22); border: 1px solid rgba(139,92,246,0.36);">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="10" fill="#6739B7"/>
+                <path d="M14.7 7.2H9.5c-.5 0-.8.3-.8.8v1.2h4.2c.2 0 .4.2.4.4v1.1H9.4c-1.1 0-1.9.8-1.9 1.9v.4c0 1.4 1.1 2.4 2.5 2.4h2.5v2.2c0 .4.3.7.7.7h1.2c.4 0 .7-.3.7-.7V8c0-.5-.3-.8-.4-.8zm-1.4 6.3h-2.9c-.5 0-.9-.3-.9-.8v-.2c0-.4.3-.7.8-.7h3v1.7z" fill="#fff"/>
+              </svg>
+            </span>
+            <span class="upi-meta"><span class="upi-name">PhonePe</span><span class="upi-sub">Instant UPI</span></span>
+          </button>
+
+          <button type="button" class="upi-btn" data-app="paytm">
+            <span class="upi-icon" style="background: rgba(0,186,242,0.16); border: 1px solid rgba(0,186,242,0.34);">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                <rect x="2" y="5" width="20" height="14" rx="4" fill="#00BAF2"/>
+                <path d="M6.2 14.8V9.2h2.3c1.2 0 1.9.6 1.9 1.7 0 1.1-.7 1.8-1.9 1.8H7.5v2.1H6.2zm1.3-3.1h.9c.5 0 .7-.3.7-.8s-.2-.7-.7-.7h-.9v1.5zm4.1 3.1V10.4h-1.4V9.2h4.1v1.2h-1.4v4.4h-1.3zm3.6 0V9.2h1.3l1.1 2.9 1.1-2.9h1.3v5.6h-1.2v-3.4l-.9 2.3h-.7l-.9-2.3v3.4h-1.1z" fill="#002970"/>
+              </svg>
+            </span>
+            <span class="upi-meta"><span class="upi-name">Paytm</span><span class="upi-sub">Paytm UPI</span></span>
+          </button>
+
+          <button type="button" class="upi-btn" data-app="navi">
+            <span class="upi-icon" style="background: rgba(16,185,129,0.18); border: 1px solid rgba(16,185,129,0.36);">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+                <rect x="2" y="2" width="20" height="20" rx="6" fill="#0F766E"/>
+                <path d="M7.5 16.5V7.5h2.1l4.8 6.1V7.5h2.1v9h-2.1l-4.8-6.1v6.1H7.5z" fill="#6EE7B7"/>
+              </svg>
+            </span>
+            <span class="upi-meta"><span class="upi-name">Navi</span><span class="upi-sub">Navi UPI</span></span>
+          </button>
+        </div>
+
+        <button type="button" class="upi-any-btn" data-app="any">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+          </svg>
+          <span id="anyUpiLabel">Open Any Installed UPI App (₹100)</span>
+        </button>
+      </section>
+
+      <section class="card qr-card" id="qrSection" aria-label="Scan or Share UPI QR Code">
+        <div class="qr-header">
+          <div>
+            <div class="qr-title">Scan, Share, or Save QR</div>
+            <div style="font-size:11.5px; color:var(--text-muted);">Works on every UPI app &amp; desktop</div>
+          </div>
+          <div class="qr-live-badge" id="qrAmountBadge">₹100 · Live QR</div>
+        </div>
+
+        <div class="qr-stage">
+          <canvas id="qrCanvas" width="260" height="260" aria-label="UPI Payment QR Code"></canvas>
+          <div class="qr-caption" id="qrCaption">Siddiq · neverchangeyourdream@oksbi</div>
+        </div>
+
+        <div class="upi-id-bar">
+          <span class="upi-id-text" id="upiIdDisplay">neverchangeyourdream@oksbi</span>
+          <button type="button" class="copy-pill" id="copyUpiBtn">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <span id="copyBtnText">Copy ID</span>
+          </button>
+        </div>
+
+        <div class="qr-actions">
+          <button type="button" class="btn-primary" id="shareQrBtn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+            </svg>
+            <span>Share QR to App</span>
+          </button>
+
+          <button type="button" class="btn-secondary" id="saveQrBtn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            <span>Save QR PNG</span>
+          </button>
+        </div>
+
+        <p class="qr-helper">
+          Tip: If your UPI app blocks direct browser links, tap <strong>Share QR to App</strong> to send this QR straight to GPay/PhonePe, or <strong>Save QR PNG</strong> for instant gallery scan.
+        </p>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         PANEL 3: WISE (READY / PLACEHOLDER)
+         ============================================================ -->
+    <div class="method-panel" id="panel-wise">
+      <section class="card" aria-label="Wise International Transfer">
+        <div class="soon-box" id="wiseBox">
+          <div class="soon-logo-circle" style="background:rgba(159,232,112,0.14); border-color:rgba(159,232,112,0.42);">
+            <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true">
+              <rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#9fe870"/>
+              <path d="M8.4 6.8h9l-2.9 10.8h-2.6l2.2-8.2H11l-1.5 2.4h3.2l-1.1 2.2H6l2.8-4.3-2.2-2.9z" fill="#163300"/>
+            </svg>
+          </div>
+          <div class="soon-pill" id="wiseStatusPill">Activating Soon</div>
+          <h3>Wise Global Bank Transfer</h3>
+          <p id="wiseDesc">Low-fee direct international bank transfers (USD, EUR, GBP, AUD, CAD) via Wise are being finalized. Meanwhile, PayPal is live right now!</p>
+          <button type="button" class="upi-any-btn" id="wiseActionBtn" style="margin-bottom:10px; display:none;">Continue to Wise</button>
+          <div class="soon-fallback-row single-col" id="wiseFallbackRow">
+            <button type="button" class="btn-primary" data-switch="paypal">Support via PayPal (Live Now)</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         PANEL 4: CASHFREE (READY / PLACEHOLDER)
+         ============================================================ -->
+    <div class="method-panel" id="panel-cashfree">
+      <section class="card" aria-label="Cashfree Payment Link">
+        <div class="soon-box" id="cashfreeBox">
+          <div class="soon-logo-circle" style="background:rgba(105,51,211,0.22); border-color:rgba(139,92,246,0.46);">
+            <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true">
+              <rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#6933d3"/>
+              <path d="M15.8 9.2a4.6 4.6 0 1 0 0 5.6" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="16.2" cy="12" r="2" fill="#00d09c"/>
+            </svg>
+          </div>
+          <div class="soon-pill" id="cashfreeStatusPill">Activating Soon</div>
+          <h3>Cashfree Cards &amp; NetBanking</h3>
+          <p id="cashfreeDesc">Cashfree instant card, wallet, and bank checkout is being set up. You can support immediately using live PayPal today!</p>
+          <button type="button" class="upi-any-btn" id="cashfreeActionBtn" style="margin-bottom:10px; display:none;">Continue to Cashfree</button>
+          <div class="soon-fallback-row single-col" id="cashfreeFallbackRow">
+            <button type="button" class="btn-primary" data-switch="paypal">Support via PayPal (Live Now)</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         PANEL 5: KO-FI (READY / PLACEHOLDER)
+         ============================================================ -->
+    <div class="method-panel" id="panel-kofi">
+      <section class="card" aria-label="Ko-fi Supporter Tip">
+        <div class="soon-box" id="kofiBox">
+          <div class="soon-logo-circle" style="background:rgba(255,94,91,0.18); border-color:rgba(255,94,91,0.45);">
+            <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true">
+              <rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#ff5e5b"/>
+              <path d="M5.8 8.8h9.2a1.1 1.1 0 0 1 1.1 1.1v3.4a4.4 4.4 0 0 1-4.4 4.4h-1.5a4.4 4.4 0 0 1-4.4-4.4V8.8z" fill="#ffffff"/>
+              <path d="M16.1 10.2h1.2a1.8 1.8 0 0 1 0 3.6h-1.2" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M10.8 15.2l-1.7-1.6a1.15 1.15 0 0 1 1.7-1.5 1.15 1.15 0 0 1 1.7 1.5l-1.7 1.6z" fill="#ff5e5b"/>
+            </svg>
+          </div>
+          <div class="soon-pill" id="kofiStatusPill">Activating Soon</div>
+          <h3>Ko-fi Creator Support</h3>
+          <p id="kofiDesc">Quick creator tipping via Ko-fi is activating soon. Use live PayPal right now to support NEXA-OnyX!</p>
+          <button type="button" class="upi-any-btn" id="kofiActionBtn" style="margin-bottom:10px; display:none;">Continue to Ko-fi</button>
+          <div class="soon-fallback-row single-col" id="kofiFallbackRow">
+            <button type="button" class="btn-primary" data-switch="paypal">Support via PayPal (Live Now)</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================================================
+         PANEL 6: BUY ME A COFFEE (READY / PLACEHOLDER)
+         ============================================================ -->
+    <div class="method-panel" id="panel-bmc">
+      <section class="card" aria-label="Buy Me a Coffee">
+        <div class="soon-box" id="bmcBox">
+          <div class="soon-logo-circle" style="background:rgba(255,221,0,0.16); border-color:rgba(255,221,0,0.48);">
+            <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true">
+              <rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#FFDD00"/>
+              <path d="M7.2 8.5h9.6l-.9 9.2a1.4 1.4 0 0 1-1.4 1.3h-5a1.4 1.4 0 0 1-1.4-1.3l-.9-9.2z" fill="#ffffff" stroke="#111827" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M6.2 8.5h11.6" stroke="#111827" stroke-width="2" stroke-linecap="round"/>
+              <path d="M9.5 12.2h5l-.5 4.6h-4l-.5-4.6z" fill="#92400e"/>
+            </svg>
+          </div>
+          <div class="soon-pill" id="bmcStatusPill">Activating Soon</div>
+          <h3>Buy Me a Coffee</h3>
+          <p id="bmcDesc">Buy Me a Coffee quick tipping is activating soon. Meanwhile, PayPal is live 24/7 for instant global support!</p>
+          <button type="button" class="upi-any-btn" id="bmcActionBtn" style="margin-bottom:10px; display:none;">Continue to Buy Me a Coffee</button>
+          <div class="soon-fallback-row single-col" id="bmcFallbackRow">
+            <button type="button" class="btn-primary" data-switch="paypal">Support via PayPal (Live Now)</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Where Support Goes (NEXA-OnyX Showcase) -->
+    <section class="card" aria-label="Where your support goes">
+      <div class="section-label"><span>Where Your Support Goes</span></div>
+      <ul class="breakdown-list">
+        <li class="breakdown-item">
+          <span class="b-dot">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          </span>
+          <div class="b-text">
+            <strong>Google Play ($25) &amp; Apple App Store ($100)</strong>
+            <span>Developer console registrations to publish NEXA-OnyX on both Android &amp; iOS.</span>
+          </div>
+        </li>
+        <li class="breakdown-item">
+          <span class="b-dot">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/></svg>
+          </span>
+          <div class="b-text">
+            <strong>AI LLM Research for Humanity ($10K Goal)</strong>
+            <span>Building AI to help with cancer &amp; biology research, science, and protecting nature.</span>
+          </div>
+        </li>
+        <li class="breakdown-item">
+          <span class="b-dot">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </span>
+          <div class="b-text">
+            <strong>College Studies &amp; Learning</strong>
+            <span>Supporting my college education and learning resources alongside building NEXA-OnyX.</span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Dynamic Bottom Alternatives Section:
+         - In Standalone UPI (?mode=upi): Shows ONLY PayPal (for Indian/local fallback) — NO Wise/Ko-fi/BMC!
+         - In PayPal or International modes (?mode=paypal, ?mode=wise, etc.): Shows Wise, Cashfree, Ko-fi, Buy Me a Coffee (and PayPal) — ZERO UPI/INR!
+         - In Universal mode: Shows clean global methods quick-links! -->
+    <section class="card alt-card" id="bottomAltCard" aria-label="Other Support Options">
+      <div class="section-label" style="margin-bottom:8px;">
+        <span id="bottomAltHeading">Other International Support Options</span>
+      </div>
+      <div class="alt-grid" id="bottomAltGrid"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="shield">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.3"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <span id="footerShieldText">100% Direct &amp; Secure Global Support</span>
+      </div>
+      <p>Contributions are voluntary personal gifts to support Siddiq's NEXA-OnyX AI development and college studies. They carry no equity or returns and are non-refundable. Payments happen directly inside PayPal or your own UPI app — never on this page.</p>
+      <div class="exit-btn-wrap">
+        <button type="button" class="exit-btn" id="cuteExitBtn" aria-label="Exit and close page" title="Tap to exit">
+          <span class="exit-btn-ico" aria-hidden="true">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18"/>
+              <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+          </span>
+          <span>Exit</span>
+        </button>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Confirmation Modal for Non-India Users Accidentally Tapping UPI in Universal Mode -->
+  <div class="upi-warn-overlay" id="upiWarnModal" role="dialog" aria-modal="true" aria-labelledby="upiWarnTitle">
+    <div class="upi-warn-box">
+      <div class="upi-warn-badge">India Bank Accounts Only</div>
+      <h3 id="upiWarnTitle">UPI is exclusively for Indian bank holders (INR ₹)</h3>
+      <p>UPI apps (Google Pay India, PhonePe, Paytm) only work with Indian bank accounts. If you are outside India, <strong>PayPal</strong> lets you support instantly in USD, EUR, GBP &amp; more. Do you still want to switch to UPI?</p>
+      <div class="upi-warn-actions">
+        <button type="button" class="btn-primary" id="upiWarnStayBtn">Stay on Global Support (PayPal)</button>
+        <button type="button" class="btn-secondary" id="upiWarnProceedBtn">Enable UPI (INR) Anyway</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Graceful Closed Overlay (only shown if browser sandbox blocks tab auto-close) -->
+  <div class="exit-closed-screen" id="exitClosedScreen" role="dialog" aria-modal="true" aria-labelledby="exitClosedTitle">
+    <div class="exit-closed-card">
+      <div class="exit-closed-orb" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18.36 6.64a9 9 0 1 1-12.73 0"/>
+          <line x1="12" y1="2" x2="12" y2="12"/>
+        </svg>
+      </div>
+      <h3 id="exitClosedTitle">Support Hub Closed</h3>
+      <p>You can safely close or switch away from this tab now. Thank you for visiting Siddiq &amp; NEXA-OnyX!</p>
+      <button type="button" class="btn-secondary" id="reopenPageBtn" style="width:100%;">Reopen Support Hub</button>
+    </div>
+  </div>
+
+  <script>
+    /* ============================================================
+       SUPPORT_CONFIG — Paste future URLs or update raised numbers
+       right here in 2 seconds!
+       ============================================================ */
+    const SUPPORT_CONFIG = {
+      // --- LIVE PAYMENT LINKS ---
+      PAYPAL_URL:    "https://paypal.me/SiddiqX7",
+      PAYPAL_HANDLE: "@SiddiqX7",
+      UPI_ID:        "neverchangeyourdream@oksbi",
+      PAYEE_NAME:    "Siddiq",
+      DEFAULT_NOTE:  "Support Siddiq NEXA-OnyX AI",
+
+      // --- READY PLACEHOLDERS (Paste URLs here to auto-activate!) ---
+      WISE_URL:      "",   // e.g. "https://wise.com/pay/me/siddiq"
+      CASHFREE_URL:  "",   // e.g. "https://payments.cashfree.com/links/..."
+      KOFI_URL:      "",   // e.g. "https://ko-fi.com/siddiq"
+      BMC_URL:       "",   // e.g. "https://buymeacoffee.com/siddiq"
+
+      // --- LIVE FUNDING PROGRESS ---
+      PLAY_STORE_GOAL_USD:   25,
+      PLAY_STORE_RAISED_USD: 0,
+      APP_STORE_GOAL_USD:    100,
+      APP_STORE_RAISED_USD:  0,
+      LLM_GOAL_USD:          10000,
+      LLM_RAISED_USD:        0,
+
+      INR_PER_USD: 88
+    };
+
+    const EU_COUNTRIES = new Set([
+      "GB","UK","DE","FR","ES","IT","NL","BE","SE","NO","DK","FI",
+      "IE","PT","AT","CH","PL","CZ","GR","HU","RO","BG","HR","SK",
+      "SI","LT","LV","EE","LU","MT","CY","IS","UA"
+    ]);
+
+    /* Authentic Multi-Color Brand SVGs */
+    const BRAND_ICONS = {
+      paypal: `<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+        <path fill="#009cde" d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106z"/>
+        <path fill="#ffffff" d="M21.222 6.917a3.35 3.35 0 0 0-.607-.541c-.013.076-.026.175-.041.254-.93 4.778-4.005 7.201-9.138 7.201h-2.19a.563.563 0 0 0-.556.479l-1.187 7.527h-.506l-.24 1.516a.56.56 0 0 0 .554.647h3.882c.46 0 .85-.334.922-.788.06-.26.76-4.852.816-5.09a.932.932 0 0 1 .923-.788h.58c3.76 0 6.705-1.528 7.565-5.946.36-1.847.174-3.388-.777-4.471z"/>
+      </svg>`,
+
+      /* India UPI: GPay + PhonePe + Paytm official trio mark */
+      upi: `<svg viewBox="0 0 28 28" width="27" height="27" aria-hidden="true">
+        <rect x="0.5" y="0.5" width="27" height="27" rx="7" fill="#062821" stroke="#34d399" stroke-width="1"/>
+        <!-- Mini GPay G -->
+        <g transform="translate(2.4,2.4) scale(0.46)">
+          <path d="M21.8 12.2c0-.7-.1-1.4-.2-2H12v3.9h5.5c-.2 1.3-1 2.4-2.1 3.1v2.6h3.4c2-1.8 3-4.6 3-7.6z" fill="#4285F4"/>
+          <path d="M12 22c2.8 0 5.1-.9 6.8-2.5l-3.4-2.6c-.9.6-2.1 1-3.4 1-2.6 0-4.9-1.8-5.7-4.2H2.8v2.7C4.5 19.7 8 22 12 22z" fill="#34A853"/>
+          <path d="M6.3 13.7c-.2-.6-.3-1.2-.3-1.7s.1-1.1.3-1.7V7.6H2.8C2.1 9 1.7 10.4 1.7 12s.4 3 1.1 4.4l3.5-2.7z" fill="#FBBC05"/>
+          <path d="M12 6.1c1.5 0 2.9.5 3.9 1.5l2.9-2.9C17.1 3.1 14.8 2 12 2 8 2 4.5 4.3 2.8 7.6l3.5 2.7C7.1 7.9 9.4 6.1 12 6.1z" fill="#EA4335"/>
+        </g>
+        <!-- Mini PhonePe -->
+        <g transform="translate(14.8,2.4) scale(0.46)">
+          <circle cx="12" cy="12" r="11" fill="#6739B7"/>
+          <path d="M15 7H9.5c-.5 0-.8.3-.8.8v1.2h4.2c.2 0 .4.2.4.4v1.1H9.4c-1.1 0-1.9.8-1.9 1.9v.4c0 1.4 1.1 2.4 2.5 2.4h2.5v2.2c0 .4.3.7.7.7h1.2c.4 0 .7-.3.7-.7V7.8c0-.5-.1-.8-.1-.8zm-1.7 6.5h-2.9c-.5 0-.9-.3-.9-.8v-.2c0-.4.3-.7.8-.7h3v1.7z" fill="#ffffff"/>
+        </g>
+        <!-- Mini Paytm Pill -->
+        <rect x="3.5" y="16" width="21" height="8.5" rx="3" fill="#00BAF2"/>
+        <text x="14" y="22.1" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="6.1" fill="#002970">Paytm</text>
+      </svg>`,
+
+      wise: `<svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true">
+        <rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#9fe870"/>
+        <path d="M8.4 6.8h9l-2.9 10.8h-2.6l2.2-8.2H11l-1.5 2.4h3.2l-1.1 2.2H6l2.8-4.3-2.2-2.9z" fill="#163300"/>
+      </svg>`,
+
+      cashfree: `<svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true">
+        <rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#6933d3"/>
+        <path d="M15.8 9.2a4.6 4.6 0 1 0 0 5.6" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="16.2" cy="12" r="2" fill="#00d09c"/>
+      </svg>`,
+
+      kofi: `<svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true">
+        <rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#ff5e5b"/>
+        <path d="M5.8 8.8h9.2a1.1 1.1 0 0 1 1.1 1.1v3.4a4.4 4.4 0 0 1-4.4 4.4h-1.5a4.4 4.4 0 0 1-4.4-4.4V8.8z" fill="#ffffff"/>
+        <path d="M16.1 10.2h1.2a1.8 1.8 0 0 1 0 3.6h-1.2" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M10.8 15.2l-1.7-1.6a1.15 1.15 0 0 1 1.7-1.5 1.15 1.15 0 0 1 1.7 1.5l-1.7 1.6z" fill="#ff5e5b"/>
+      </svg>`,
+
+      bmc: `<svg viewBox="0 0 24 24" width="25" height="25" aria-hidden="true">
+        <rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#FFDD00"/>
+        <path d="M7.2 8.5h9.6l-.9 9.2a1.4 1.4 0 0 1-1.4 1.3h-5a1.4 1.4 0 0 1-1.4-1.3l-.9-9.2z" fill="#ffffff" stroke="#111827" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="M6.2 8.5h11.6" stroke="#111827" stroke-width="2" stroke-linecap="round"/>
+        <path d="M9.5 12.2h5l-.5 4.6h-4l-.5-4.6z" fill="#92400e"/>
+      </svg>`
+    };
+
+    const METHOD_META = {
+      paypal:   { name: "PayPal",   short: "PayPal",   sub: "Cards & Global",  urlKey: "PAYPAL_URL",   live: true },
+      upi:      { name: "UPI",      short: "UPI",      sub: "GPay · PhonePe",  urlKey: "UPI_ID",       live: true },
+      wise:     { name: "Wise",     short: "Wise",     sub: "SEPA & Bank",     urlKey: "WISE_URL",     live: false },
+      cashfree: { name: "Cashfree", short: "Cashfree", sub: "Cards & Bank",    urlKey: "CASHFREE_URL", live: false },
+      kofi:     { name: "Ko-fi",    short: "Ko-fi",    sub: "Creator Tip",     urlKey: "KOFI_URL",     live: false },
+      bmc:      { name: "Buy Me a Coffee", short: "Coffee", sub: "Quick Tip",  urlKey: "BMC_URL",      live: false }
+    };
+
+    const CURRENCIES = {
+      USD: { code: "USD", symbol: "$",  rate: 1,     presets: [3, 5, 10, 25, 50],            defaultAmt: 10 },
+      EUR: { code: "EUR", symbol: "€",  rate: 0.92,  presets: [3, 5, 10, 25, 50],            defaultAmt: 10 },
+      GBP: { code: "GBP", symbol: "£",  rate: 0.79,  presets: [3, 5, 10, 20, 40],            defaultAmt: 10 },
+      CAD: { code: "CAD", symbol: "C$", rate: 1.38,  presets: [5, 10, 15, 35, 70],           defaultAmt: 15 },
+      AUD: { code: "AUD", symbol: "A$", rate: 1.53,  presets: [5, 10, 15, 35, 75],           defaultAmt: 15 },
+      JPY: { code: "JPY", symbol: "¥",  rate: 152,   presets: [500, 1000, 1500, 3500, 7500], defaultAmt: 1500 },
+      SGD: { code: "SGD", symbol: "S$", rate: 1.34,  presets: [5, 10, 15, 35, 65],           defaultAmt: 15 },
+      INR: { code: "INR", symbol: "₹",  rate: SUPPORT_CONFIG.INR_PER_USD, presets: [50, 100, 200, 500, 1000], defaultAmt: 100 }
+    };
+
+    const NOTE_EXAMPLES = [
+      "Good luck with the NEXA-OnyX launch!",
+      "Excited to try your AI app on launch day!",
+      "Keep building AI for humanity & science!",
+      "Coffee on me — crush your college exams!",
+      "Rooting for you from across the world!",
+      "To the Play Store & App Store!",
+      "Amazing work building an AI from scratch!",
+      "For cancer & biology research — never stop!",
+      "Small gift for a big dream — go Siddiq!",
+      "Can't wait to download NEXA-OnyX!",
+      "Protect nature & build ethical AI!",
+      "Wishing you huge success with NEXA-OnyX!",
+      "Here's to your first 100,000 downloads!",
+      "Keep innovating, future AI pioneer!",
+      "Proud to support a student builder!",
+      "Love the cute flying robot — keep coding!"
+    ];
+
+    /* 10 Vibrant Color Themes for the Upgraded 3D Flying Robot */
+    const ROBOT_THEMES = [
+      { name: "Indigo Emerald",  glow: "rgba(99,102,241,0.44)",  head: ["#3b4263","#171b2c","#090b13"], body: ["#4f46e5","#312e81","#111322"], orb: ["#6ee7b7","#10b981","#047857"], eye: "#6ee7b7", ant: "#6366f1", ear: "#312e81", earS: "#818cf8", smile: "#a5b4fc", core: "#38bdf8", cheek: "#fb7185", flame: ["#ffffff","#38bdf8","#6366f1"] },
+      { name: "Sakura Pink",     glow: "rgba(244,114,182,0.50)", head: ["#5e2d52","#2a1228","#120714"], body: ["#ec4899","#9d174d","#24091a"], orb: ["#67e8f9","#06b6d4","#0e7490"], eye: "#67e8f9", ant: "#f472b6", ear: "#831843", earS: "#f9a8d4", smile: "#fbcfe8", core: "#f472b6", cheek: "#fde047", flame: ["#ffffff","#f472b6","#ec4899"] },
+      { name: "Solar Gold",      glow: "rgba(251,191,36,0.46)",  head: ["#5c4420","#291d0c","#120d05"], body: ["#f59e0b","#b45309","#241405"], orb: ["#fde047","#eab308","#a16207"], eye: "#fde047", ant: "#fbbf24", ear: "#78350f", earS: "#fcd34d", smile: "#fef08a", core: "#fb923c", cheek: "#fb7185", flame: ["#ffffff","#fde047","#f59e0b"] },
+      { name: "Cyber Violet",    glow: "rgba(168,85,247,0.50)",  head: ["#4a2b69","#1f1130","#0d0717"], body: ["#9333ea","#581c87","#180826"], orb: ["#f0abfc","#d946ef","#86198f"], eye: "#f0abfc", ant: "#c084fc", ear: "#4c1d95", earS: "#d8b4fe", smile: "#e9d5ff", core: "#e879f9", cheek: "#f472b6", flame: ["#ffffff","#e879f9","#9333ea"] },
+      { name: "Mint Sky",        glow: "rgba(45,212,191,0.48)",  head: ["#1f5254","#0e2729","#061214"], body: ["#14b8a6","#0f766e","#071f1e"], orb: ["#7dd3fc","#0ea5e9","#0369a1"], eye: "#5eead4", ant: "#2dd4bf", ear: "#115e59", earS: "#99f6e4", smile: "#bae6fd", core: "#38bdf8", cheek: "#fda4af", flame: ["#ffffff","#5eead4","#0ea5e9"] },
+      { name: "Ruby Coral",      glow: "rgba(251,113,133,0.48)", head: ["#5e2630","#2a1016","#14070a"], body: ["#e11d48","#9f1239","#24070f"], orb: ["#fda4af","#f43f5e","#be123c"], eye: "#fda4af", ant: "#fb7185", ear: "#881337", earS: "#fecdd3", smile: "#ffe4e6", core: "#fbbf24", cheek: "#fde047", flame: ["#ffffff","#fb7185","#e11d48"] },
+      { name: "Aurora Neon",     glow: "rgba(56,189,248,0.52)",  head: ["#164e63","#082f49","#041320"], body: ["#0284c7","#0369a1","#082032"], orb: ["#a7f3d0","#34d399","#059669"], eye: "#38bdf8", ant: "#34d399", ear: "#0c4a6e", earS: "#7dd3fc", smile: "#6ee7b7", core: "#2dd4bf", cheek: "#f472b6", flame: ["#ffffff","#38bdf8","#34d399"] },
+      { name: "Sunset Orange",   glow: "rgba(251,146,60,0.50)",  head: ["#6b2c1a","#33130b","#140704"], body: ["#ea580c","#c2410c","#2b0e05"], orb: ["#fed7aa","#fb923c","#ea580c"], eye: "#fde68a", ant: "#fb923c", ear: "#7c2d12", earS: "#fdba74", smile: "#fed7aa", core: "#f43f5e", cheek: "#fda4af", flame: ["#ffffff","#fb923c","#f43f5e"] },
+      { name: "Arctic Diamond",  glow: "rgba(186,230,253,0.48)", head: ["#334155","#1e293b","#0f172a"], body: ["#64748b","#334155","#0f172a"], orb: ["#e0f2fe","#7dd3fc","#0284c7"], eye: "#e0f2fe", ant: "#bae6fd", ear: "#1e293b", earS: "#e0f2fe", smile: "#7dd3fc", core: "#38bdf8", cheek: "#f9a8d4", flame: ["#ffffff","#bae6fd","#38bdf8"] },
+      { name: "Cosmic Orchid",   glow: "rgba(217,70,239,0.50)",  head: ["#4c1d57","#260d2e","#100514"], body: ["#c026d3","#701a75","#200724"], orb: ["#67e8f9","#38bdf8","#4f46e5"], eye: "#67e8f9", ant: "#f0abfc", ear: "#581c87", earS: "#f5d0fe", smile: "#bae6fd", core: "#fbbf24", cheek: "#fb7185", flame: ["#ffffff","#f0abfc","#38bdf8"] }
+    ];
+
+    /* 18 Cute Synthesized Offline Robot Voices & Melodies */
+    const RobotAudio = (() => {
+      let ctx = null;
+      function getCtx() {
+        if (!ctx) {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          if (AC) ctx = new AC();
+        }
+        if (ctx && ctx.state === "suspended") ctx.resume().catch(() => {});
+        return ctx;
+      }
+      function tone(c, type, f1, f2, dur, start, vol = 0.12) {
+        const osc = c.createOscillator();
+        const g = c.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(f1, start);
+        if (f2 !== f1) osc.frequency.exponentialRampToValueAtTime(Math.max(40, f2), start + dur);
+        g.gain.setValueAtTime(0.001, start);
+        g.gain.linearRampToValueAtTime(vol, start + 0.015);
+        g.gain.exponentialRampToValueAtTime(0.001, start + dur);
+        osc.connect(g); g.connect(c.destination);
+        osc.start(start); osc.stop(start + dur + 0.02);
+      }
+
+      const SOUNDS = [
+        (c, t) => { tone(c, "sine", 580, 1180, 0.14, t, 0.13); tone(c, "triangle", 980, 1480, 0.12, t + 0.1, 0.10); },
+        (c, t) => { tone(c, "sine", 520, 680, 0.09, t, 0.12); tone(c, "sine", 780, 1040, 0.11, t + 0.11, 0.12); },
+        (c, t) => { [523, 659, 784, 1047].forEach((f, i) => tone(c, "triangle", f, f * 1.03, 0.10, t + i * 0.055, 0.10)); },
+        (c, t) => { [740, 920, 790, 1120].forEach((f, i) => tone(c, "sine", f, f + 120, 0.065, t + i * 0.06, 0.11)); },
+        (c, t) => { tone(c, "triangle", 660, 660, 0.09, t, 0.11); tone(c, "sine", 990, 1320, 0.22, t + 0.08, 0.13); },
+        (c, t) => { tone(c, "sine", 420, 880, 0.18, t, 0.12); },
+        (c, t) => { tone(c, "sine", 280, 740, 0.16, t, 0.13); tone(c, "sine", 740, 520, 0.12, t + 0.12, 0.09); },
+        (c, t) => { [880, 1175, 1397].forEach((f, i) => tone(c, "sine", f, f, 0.16, t + i * 0.065, 0.09)); },
+        (c, t) => { [480, 560, 480, 640, 820].forEach((f, i) => tone(c, "triangle", f, f + 40, 0.055, t + i * 0.048, 0.10)); },
+        (c, t) => { tone(c, "sine", 440, 587, 0.08, t, 0.12); tone(c, "sine", 587, 880, 0.14, t + 0.10, 0.13); },
+        (c, t) => { tone(c, "sine", 960, 440, 0.10, t, 0.10); tone(c, "sine", 440, 1280, 0.14, t + 0.09, 0.11); },
+        (c, t) => { [587, 740, 880, 1175].forEach((f, i) => tone(c, "triangle", f, f, i === 3 ? 0.22 : 0.08, t + i * 0.07, 0.11)); },
+        /* 6 New Cute Extra Voices */
+        (c, t) => { [659, 784, 988, 1319, 1568].forEach((f, i) => tone(c, "sine", f, f * 1.02, 0.09, t + i * 0.045, 0.095)); },
+        (c, t) => { tone(c, "sine", 900, 1350, 0.07, t, 0.11); tone(c, "sine", 950, 1480, 0.09, t + 0.09, 0.12); },
+        (c, t) => { tone(c, "triangle", 360, 960, 0.11, t, 0.11); tone(c, "sine", 960, 1440, 0.15, t + 0.10, 0.11); },
+        (c, t) => { [1047, 880, 1047, 1319].forEach((f, i) => tone(c, "sine", f, f, 0.08, t + i * 0.06, 0.10)); },
+        (c, t) => { tone(c, "sine", 700, 1150, 0.08, t, 0.11); tone(c, "sine", 1150, 820, 0.07, t + 0.08, 0.09); tone(c, "triangle", 820, 1520, 0.14, t + 0.14, 0.12); },
+        (c, t) => { [523, 659, 988, 1047].forEach((f, i) => tone(c, "sine", f, f + 30, 0.12, t + i * 0.06, 0.10)); }
+      ];
+
+      let lastIdx = -1;
+      function playRandom() {
+        try {
+          const c = getCtx();
+          if (!c) return;
+          let idx = Math.floor(Math.random() * SOUNDS.length);
+          if (idx === lastIdx) idx = (idx + 1) % SOUNDS.length;
+          lastIdx = idx;
+          SOUNDS[idx](c, c.currentTime + 0.01);
+        } catch (e) {}
+      }
+      return { playRandom };
+    })();
+
+    /* ============================================================
+       OFFLINE PURE-JS QR CODE ENGINE (ISO/IEC 18004, EC Level M)
+       ============================================================ */
+    const QREngine = (() => {
+      const VER_INFO_M = {
+        1:[16,10,1,16,0,0], 2:[28,16,1,28,0,0], 3:[44,26,1,44,0,0], 4:[64,18,2,32,0,0],
+        5:[86,24,2,43,0,0], 6:[108,16,4,27,0,0], 7:[124,18,4,31,0,0], 8:[154,22,2,38,2,39],
+        9:[182,22,3,36,2,37], 10:[216,26,4,43,1,44]
+      };
+      const ALIGN_POS = {
+        1:[], 2:[6,18], 3:[6,22], 4:[6,26], 5:[6,30],
+        6:[6,34], 7:[6,22,38], 8:[6,24,42], 9:[6,26,46], 10:[6,28,50]
+      };
+      const EXP = new Uint8Array(512), LOG = new Uint8Array(256);
+      let x = 1;
+      for (let i = 0; i < 255; i++) { EXP[i] = x; LOG[x] = i; x <<= 1; if (x & 0x100) x ^= 0x11D; }
+      for (let i = 255; i < 512; i++) EXP[i] = EXP[i - 255];
+      const gfMul = (a, b) => (a === 0 || b === 0) ? 0 : EXP[LOG[a] + LOG[b]];
+
+      function rsGenPoly(deg) {
+        let poly = [1];
+        for (let i = 0; i < deg; i++) {
+          const nxt = new Array(poly.length + 1).fill(0);
+          for (let j = 0; j < poly.length; j++) { nxt[j] ^= poly[j]; nxt[j + 1] ^= gfMul(poly[j], EXP[i]); }
+          poly = nxt;
+        }
+        return poly;
+      }
+      function rsEncode(data, ecLen) {
+        const gen = rsGenPoly(ecLen), rem = data.concat(new Array(ecLen).fill(0));
+        for (let i = 0; i < data.length; i++) {
+          const coef = rem[i];
+          if (coef !== 0) for (let j = 1; j < gen.length; j++) rem[i + j] ^= gfMul(gen[j], coef);
+        }
+        return rem.slice(data.length);
+      }
+      function getFormatBits(mask) {
+        const data = mask & 7; let rem = data << 10;
+        for (let i = 4; i >= 0; i--) if ((rem >> (i + 10)) & 1) rem ^= (0x537 << i);
+        return ((data << 10) | rem) ^ 0x5412;
+      }
+      function getVersionBits(ver) {
+        let rem = ver << 12;
+        for (let i = 5; i >= 0; i--) if ((rem >> (i + 12)) & 1) rem ^= (0x1F25 << i);
+        return (ver << 12) | rem;
+      }
+      const MASK_FNS = [
+        (r, c) => (r + c) % 2 === 0, (r, c) => r % 2 === 0, (r, c) => c % 3 === 0, (r, c) => (r + c) % 3 === 0,
+        (r, c) => (Math.floor(r / 2) + Math.floor(c / 3)) % 2 === 0,
+        (r, c) => ((r * c) % 2 + (r * c) % 3) === 0,
+        (r, c) => (((r * c) % 2 + (r * c) % 3) % 2) === 0,
+        (r, c) => (((r + c) % 2 + (r * c) % 3) % 2) === 0
+      ];
+      function penaltyScore(mat, size) {
+        let score = 0;
+        for (let r = 0; r < size; r++) {
+          let runR = 1, runC = 1;
+          for (let c = 1; c < size; c++) {
+            if (mat[r][c] === mat[r][c - 1]) { runR++; if (runR === 5) score += 3; else if (runR > 5) score += 1; } else runR = 1;
+            if (mat[c][r] === mat[c - 1][r]) { runC++; if (runC === 5) score += 3; else if (runC > 5) score += 1; } else runC = 1;
+          }
+        }
+        for (let r = 0; r < size - 1; r++) for (let c = 0; c < size - 1; c++) {
+          const v = mat[r][c]; if (v === mat[r][c + 1] && v === mat[r + 1][c] && v === mat[r + 1][c + 1]) score += 3;
+        }
+        const p1 = [1,0,1,1,1,0,1,0,0,0,0], p2 = [0,0,0,0,1,0,1,1,1,0,1];
+        for (let r = 0; r < size; r++) for (let c = 0; c <= size - 11; c++) {
+          let m1 = true, m2 = true, m3 = true, m4 = true;
+          for (let k = 0; k < 11; k++) {
+            if (mat[r][c + k] !== p1[k]) m1 = false; if (mat[r][c + k] !== p2[k]) m2 = false;
+            if (mat[c + k][r] !== p1[k]) m3 = false; if (mat[c + k][r] !== p2[k]) m4 = false;
+          }
+          if (m1 || m2) score += 40; if (m3 || m4) score += 40;
+        }
+        let dark = 0; for (let r = 0; r < size; r++) for (let c = 0; c < size; c++) if (mat[r][c]) dark++;
+        score += Math.floor(Math.abs(((dark * 100) / (size * size)) - 50) / 5) * 10;
+        return score;
+      }
+      function encode(text) {
+        const raw = Array.from(new TextEncoder().encode(text));
+        let ver = 0;
+        for (let v = 1; v <= 10; v++) {
+          const cap = VER_INFO_M[v][0], lenBits = v <= 9 ? 8 : 16;
+          if (4 + lenBits + raw.length * 8 <= cap * 8) { ver = v; break; }
+        }
+        if (!ver) ver = 10;
+        const [cap, ecCw, b1, d1, b2, d2] = VER_INFO_M[ver];
+        const bits = [], pushBits = (val, n) => { for (let i = n - 1; i >= 0; i--) bits.push((val >> i) & 1); };
+        pushBits(0b0100, 4); pushBits(raw.length, ver <= 9 ? 8 : 16);
+        for (const b of raw) pushBits(b, 8);
+        pushBits(0, Math.min(4, cap * 8 - bits.length));
+        while (bits.length % 8 !== 0) bits.push(0);
+        const dataBytes = [];
+        for (let i = 0; i < bits.length; i += 8) { let v = 0; for (let j = 0; j < 8; j++) v = (v << 1) | bits[i + j]; dataBytes.push(v); }
+        const pad = [0xEC, 0x11]; let pi = 0;
+        while (dataBytes.length < cap) { dataBytes.push(pad[pi]); pi ^= 1; }
+        const blocksData = [], blocksEc = []; let idx = 0;
+        for (let i = 0; i < b1; i++) { const blk = dataBytes.slice(idx, idx + d1); idx += d1; blocksData.push(blk); blocksEc.push(rsEncode(blk, ecCw)); }
+        for (let i = 0; i < b2; i++) { const blk = dataBytes.slice(idx, idx + d2); idx += d2; blocksData.push(blk); blocksEc.push(rsEncode(blk, ecCw)); }
+        const codewords = [], maxD = Math.max(d1, d2);
+        for (let i = 0; i < maxD; i++) for (const blk of blocksData) if (i < blk.length) codewords.push(blk[i]);
+        for (let i = 0; i < ecCw; i++) for (const blk of blocksEc) codewords.push(blk[i]);
+        const size = ver * 4 + 17;
+        const base = Array.from({ length: size }, () => new Uint8Array(size));
+        const func = Array.from({ length: size }, () => new Uint8Array(size));
+        const setFunc = (r, c, v) => { if (r >= 0 && r < size && c >= 0 && c < size) { base[r][c] = v ? 1 : 0; func[r][c] = 1; } };
+        for (const [fr, fc] of [[0,0],[0,size-7],[size-7,0]]) for (let dr = -1; dr <= 7; dr++) for (let dc = -1; dc <= 7; dc++) {
+          const on = (dr >= 0 && dr <= 6 && dc >= 0 && dc <= 6) && (dr === 0 || dr === 6 || dc === 0 || dc === 6 || (dr >= 2 && dr <= 4 && dc >= 2 && dc <= 4));
+          setFunc(fr + dr, fc + dc, on);
+        }
+        for (const r of ALIGN_POS[ver]) for (const c of ALIGN_POS[ver]) {
+          if (func[r][c]) continue;
+          for (let dr = -2; dr <= 2; dr++) for (let dc = -2; dc <= 2; dc++) setFunc(r + dr, c + dc, Math.max(Math.abs(dr), Math.abs(dc)) !== 1);
+        }
+        for (let i = 8; i < size - 8; i++) { if (!func[6][i]) setFunc(6, i, i % 2 === 0); if (!func[i][6]) setFunc(i, 6, i % 2 === 0); }
+        setFunc(size - 8, 8, 1);
+        for (let i = 0; i < 9; i++) { if (!func[8][i]) setFunc(8, i, 0); if (!func[i][8]) setFunc(i, 8, 0); }
+        for (let i = 0; i < 8; i++) { setFunc(8, size - 1 - i, 0); setFunc(size - 1 - i, 8, 0); }
+        if (ver >= 7) { const vb = getVersionBits(ver); for (let i = 0; i < 18; i++) { const bit = (vb >> i) & 1, r = Math.floor(i / 3), c = size - 11 + (i % 3); setFunc(r, c, bit); setFunc(c, r, bit); } }
+        const cwBits = []; for (const cw of codewords) for (let i = 7; i >= 0; i--) cwBits.push((cw >> i) & 1);
+        let bi = 0, up = true, col = size - 1;
+        while (col > 0) {
+          if (col === 6) col--;
+          for (let step = 0; step < size; step++) {
+            const row = up ? (size - 1 - step) : step;
+            for (let dc = 0; dc >= -1; dc--) { const c = col + dc; if (!func[row][c]) base[row][c] = bi < cwBits.length ? cwBits[bi++] : 0; }
+          }
+          up = !up; col -= 2;
+        }
+        let bestMat = null, bestScore = Infinity;
+        for (let m = 0; m < 8; m++) {
+          const mat = base.map(row => Uint8Array.from(row)), mfn = MASK_FNS[m];
+          for (let r = 0; r < size; r++) for (let c = 0; c < size; c++) if (!func[r][c] && mfn(r, c)) mat[r][c] ^= 1;
+          const fb = getFormatBits(m);
+          for (let i = 0; i < 6; i++) mat[8][i] = (fb >> (14 - i)) & 1;
+          mat[8][7] = (fb >> 8) & 1; mat[8][8] = (fb >> 7) & 1; mat[7][8] = (fb >> 6) & 1;
+          for (let i = 0; i < 6; i++) mat[5 - i][8] = (fb >> (5 - i)) & 1;
+          for (let i = 0; i < 7; i++) mat[size - 1 - i][8] = (fb >> (14 - i)) & 1;
+          for (let i = 0; i < 8; i++) mat[8][size - 8 + i] = (fb >> (7 - i)) & 1;
+          const sc = penaltyScore(mat, size); if (sc < bestScore) { bestScore = sc; bestMat = mat; }
+        }
+        return bestMat;
+      }
+      return { encode };
+    })();
+
+    /* ============================================================
+       STATE & DOM REFERENCES
+       ============================================================ */
+    const state = {
+      pageMode: "universal",   // "universal" | "upi" | "paypal" | "wise" | "cashfree" | "kofi" | "bmc"
+      method: "paypal",
+      globalCurrency: "USD",
+      isIndiaVisitor: false,
+      regionZone: "GLOBAL",    // "IN" | "EU" | "US" | "GLOBAL"
+      regionCode: "GLOBAL",
+      regionLabel: "Global · USD/EUR/GBP/INR",
+      robotThemeIdx: 0,
+      currentQrMatrix: null,
+      upiWarnConfirmed: false
+    };
+
+    const $ = id => document.getElementById(id);
+    const amountInput = $("amountInput");
+    const clearAmtBtn = $("clearAmtBtn");
+    const noteInput = $("noteInput");
+    const presetGroup = $("presetGroup");
+    const currencySymbol = $("currencySymbol");
+    const currencySwitcherWrap = $("currencySwitcherWrap");
+    const inrLockBadge = $("inrLockBadge");
+    const qrCanvas = $("qrCanvas");
+    const qrAmountBadge = $("qrAmountBadge");
+    const anyUpiLabel = $("anyUpiLabel");
+    const copyUpiBtn = $("copyUpiBtn");
+    const copyBtnText = $("copyBtnText");
+    const shareQrBtn = $("shareQrBtn");
+    const saveQrBtn = $("saveQrBtn");
+    const mascotEl = $("mascot");
+    const toastEl = $("toast");
+
+    let toastTimer = null;
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove("show"), 3100);
+    }
+
+    /* ============================================================
+       +20% UPGRADED INTERACTIVE COLOR-CHANGING FLYING ROBOT
+       ============================================================ */
+    function applyRobotTheme(theme) {
+      document.documentElement.style.setProperty("--bot-glow", theme.glow);
+      $("gHead0").setAttribute("stop-color", theme.head[0]);
+      $("gHead1").setAttribute("stop-color", theme.head[1]);
+      $("gHead2").setAttribute("stop-color", theme.head[2]);
+      $("gBody0").setAttribute("stop-color", theme.body[0]);
+      $("gBody1").setAttribute("stop-color", theme.body[1]);
+      $("gBody2").setAttribute("stop-color", theme.body[2]);
+      $("gOrb0").setAttribute("stop-color", theme.orb[0]);
+      $("gOrb1").setAttribute("stop-color", theme.orb[1]);
+      $("gOrb2").setAttribute("stop-color", theme.orb[2]);
+      $("gFlame0").setAttribute("stop-color", theme.flame[0]);
+      $("gFlame1").setAttribute("stop-color", theme.flame[1]);
+      $("gFlame2").setAttribute("stop-color", theme.flame[2]);
+      $("botEyeL").setAttribute("fill", theme.eye);
+      $("botEyeR").setAttribute("fill", theme.eye);
+      $("botHappyL").setAttribute("stroke", theme.eye);
+      $("botHappyR").setAttribute("stroke", theme.eye);
+      $("botAntenna").setAttribute("stroke", theme.ant);
+      $("botEarL").setAttribute("fill", theme.ear);
+      $("botEarR").setAttribute("fill", theme.ear);
+      $("botEarL").setAttribute("stroke", theme.earS);
+      $("botEarR").setAttribute("stroke", theme.earS);
+      $("botSmile").setAttribute("stroke", theme.smile);
+      $("botCore").setAttribute("fill", theme.core);
+      $("botCheekL").setAttribute("fill", theme.cheek);
+      $("botCheekR").setAttribute("fill", theme.cheek);
+    }
+
+    function spawnSparkles(color) {
+      const syms = ["✦", "♥", "★", "♪", "✧", "❖"];
+      for (let i = 0; i < 6; i++) {
+        const sp = document.createElement("span");
+        sp.className = "bot-sparkle";
+        sp.textContent = syms[i % syms.length];
+        sp.style.color = color;
+        sp.style.left = "36px";
+        sp.style.top = "34px";
+        sp.style.setProperty("--tx", `${(Math.random() - 0.5) * 86}px`);
+        sp.style.setProperty("--ty", `${-26 - Math.random() * 40}px`);
+        mascotEl.appendChild(sp);
+        setTimeout(() => sp.remove(), 800);
+      }
+    }
+
+    function bounceMascot(withSoundAndColor = false) {
+      mascotEl.classList.add("excited");
+      setTimeout(() => mascotEl.classList.remove("excited"), 460);
+      if (withSoundAndColor) {
+        RobotAudio.playRandom();
+        state.robotThemeIdx = (state.robotThemeIdx + 1) % ROBOT_THEMES.length;
+        const theme = ROBOT_THEMES[state.robotThemeIdx];
+        applyRobotTheme(theme);
+        spawnSparkles(theme.eye);
+      }
+    }
+
+    const ROBOT_MESSAGES = [
+      "Beep boop! Thanks for supporting Siddiq & NEXA-OnyX!",
+      "Yay! New color theme unlocked — tap again for more!",
+      "NEXA-OnyX says thank you for believing in student AI!",
+      "Bleep bloop! Every bit helps launch on Play Store & App Store!",
+      "Saving humanity & protecting nature — one line of code at a time!",
+      "Thrusters full! You're making an indie creator's dream real!",
+      "Happy mode activated! Keep tapping for 18 cute voices!",
+      "Aurora glow unlocked — thank you from the heart!",
+      "Quantum sparkle boost! NEXA-OnyX appreciates you!",
+      "Cosmic mode ready — let's build the future together!"
+    ];
+
+    mascotEl.addEventListener("click", () => {
+      bounceMascot(true);
+      showToast(ROBOT_MESSAGES[state.robotThemeIdx % ROBOT_MESSAGES.length]);
+    });
+    mascotEl.addEventListener("keydown", e => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); mascotEl.click(); }
+    });
+
+    /* ============================================================
+       REGION & CURRENCY AUTO-DETECTION (NO "India UPI" LABEL!)
+       ============================================================ */
+    const GLOBAL_CURRENCY_TAG = "Global · USD/EUR/GBP/INR";
+
+    function detectByTimezoneAndLocale() {
+      let tz = "";
+      try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
+      const lang = (navigator.language || "en-US").toUpperCase();
+
+      if (tz === "Asia/Kolkata" || tz === "Asia/Calcutta" || lang.endsWith("-IN")) {
+        return { isIndia: true, zone: "IN", currency: "USD", regionCode: "IN", label: GLOBAL_CURRENCY_TAG };
+      }
+      if (tz === "Europe/London" || lang.endsWith("-GB")) {
+        return { isIndia: false, zone: "EU", currency: "GBP", regionCode: "UK", label: GLOBAL_CURRENCY_TAG };
+      }
+      if (tz.startsWith("Europe/")) {
+        return { isIndia: false, zone: "EU", currency: "EUR", regionCode: "EU", label: GLOBAL_CURRENCY_TAG };
+      }
+      if (tz.startsWith("Australia/") || lang.endsWith("-AU")) {
+        return { isIndia: false, zone: "GLOBAL", currency: "AUD", regionCode: "AU", label: GLOBAL_CURRENCY_TAG };
+      }
+      if (tz === "Asia/Tokyo" || lang.endsWith("-JP")) {
+        return { isIndia: false, zone: "GLOBAL", currency: "JPY", regionCode: "JP", label: GLOBAL_CURRENCY_TAG };
+      }
+      if (tz === "Asia/Singapore" || lang.endsWith("-SG")) {
+        return { isIndia: false, zone: "GLOBAL", currency: "SGD", regionCode: "SG", label: GLOBAL_CURRENCY_TAG };
+      }
+      if (/America\/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|Montreal)/.test(tz) || lang.endsWith("-CA")) {
+        return { isIndia: false, zone: "US", currency: "CAD", regionCode: "CA", label: GLOBAL_CURRENCY_TAG };
+      }
+      if (tz.startsWith("America/") || lang.endsWith("-US")) {
+        return { isIndia: false, zone: "US", currency: "USD", regionCode: "US", label: GLOBAL_CURRENCY_TAG };
+      }
+      return { isIndia: false, zone: "GLOBAL", currency: "USD", regionCode: "GLOBAL", label: GLOBAL_CURRENCY_TAG };
+    }
+
+    function getUniversalMethodOrder() {
+      if (state.regionZone === "IN") {
+        return ["upi", "paypal", "wise", "cashfree", "kofi", "bmc"];
+      }
+      if (state.regionZone === "EU") {
+        return ["wise", "paypal", "cashfree", "kofi", "bmc", "upi"];
+      }
+      return ["paypal", "wise", "cashfree", "kofi", "bmc", "upi"];
+    }
+
+    function isMethodLive(key) {
+      if (key === "paypal" || key === "upi") return true;
+      const meta = METHOD_META[key];
+      return Boolean(meta && SUPPORT_CONFIG[meta.urlKey] && SUPPORT_CONFIG[meta.urlKey].trim());
+    }
+
+    function renderUniversalMethodGrid() {
+      const grid = $("methodGrid");
+      const order = getUniversalMethodOrder();
+      grid.innerHTML = "";
+      order.forEach(key => {
+        const meta = METHOD_META[key];
+        const live = isMethodLive(key);
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "method-tab" + (state.method === key ? " active" : "");
+        btn.setAttribute("role", "tab");
+        btn.setAttribute("data-method", key);
+        btn.setAttribute("aria-selected", state.method === key ? "true" : "false");
+        btn.innerHTML = `
+          <span class="method-dot ${live ? "live" : "soon"}" title="${live ? "Live" : "Activating Soon"}"></span>
+          <span class="method-icon">${BRAND_ICONS[key]}</span>
+          <span class="method-name">${meta.short}</span>`;
+        btn.addEventListener("click", () => handleUniversalTabClick(key));
+        grid.appendChild(btn);
+      });
+    }
+
+    function handleUniversalTabClick(key) {
+      bounceMascot(false);
+      /* In Universal Mode, if a non-India user taps UPI, show the India-only confirmation modal first! */
+      if (key === "upi" && state.pageMode === "universal" && !state.isIndiaVisitor && !state.upiWarnConfirmed) {
+        $("upiWarnModal").classList.add("open");
+        return;
+      }
+      selectMethod(key, true);
+    }
+
+    let userManuallyPickedCurrency = false;
+    let userManuallyPickedMethod = false;
+
+    function applyGeoResult(geo) {
+      state.isIndiaVisitor = geo.isIndia;
+      state.regionZone = geo.zone;
+      state.regionCode = geo.regionCode;
+      state.regionLabel = geo.label;
+      $("regionBadge").textContent = geo.label;
+
+      if (!userManuallyPickedCurrency && CURRENCIES[geo.currency] && geo.currency !== "INR") {
+        state.globalCurrency = geo.currency;
+      }
+      renderUniversalMethodGrid();
+      renderPaypalRegionalGrid();
+      updateGoalsDisplay();
+      if (state.method !== "upi") {
+        renderCurrencyButtons();
+        renderPresets();
+        updateAllPaymentOutputs();
+      }
+    }
+
+    function tryLiveIpRefine() {
+      if (typeof fetch !== "function") return;
+      const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+      const timer = ctrl ? setTimeout(() => ctrl.abort(), 2400) : null;
+      fetch("https://ipapi.co/json/", ctrl ? { signal: ctrl.signal } : {})
+        .then(r => r.ok ? r.json() : null)
+        .then(data => {
+          if (timer) clearTimeout(timer);
+          if (!data || !data.country_code) return;
+          const cc = String(data.country_code).toUpperCase();
+          const cur = String(data.currency || "USD").toUpperCase();
+          const isIn = cc === "IN";
+          const isEu = EU_COUNTRIES.has(cc);
+          const zone = isIn ? "IN" : (isEu ? "EU" : ((cc === "US" || cc === "CA") ? "US" : "GLOBAL"));
+          const mappedCurr = CURRENCIES[cur] && cur !== "INR" ? cur : "USD";
+          const regCode = isIn ? "IN" : (cc === "GB" ? "UK" : (cc === "US" ? "US" : (cur === "EUR" ? "EU" : cc)));
+          const label = GLOBAL_CURRENCY_TAG;
+
+          applyGeoResult({ isIndia: isIn, zone, currency: mappedCurr, regionCode: regCode, label });
+
+          if (state.pageMode === "universal" && !userManuallyPickedMethod) {
+            const autoMethod = isIn ? "upi" : "paypal";
+            if (state.method !== autoMethod) selectMethod(autoMethod, false);
+          }
+        })
+        .catch(() => { if (timer) clearTimeout(timer); });
+    }
+
+    /* ============================================================
+       GOAL METERS (0% FIXED — ZERO FAKE GLOW)
+       ============================================================ */
+    function getActiveCurrency() {
+      return state.method === "upi" ? CURRENCIES.INR : (CURRENCIES[state.globalCurrency] || CURRENCIES.USD);
+    }
+
+    function formatGoalMoney(usdAmount, currObj) {
+      const val = Math.round(usdAmount * currObj.rate);
+      const locale = currObj.code === "INR" ? "en-IN" : "en-US";
+      return `${currObj.symbol}${val.toLocaleString(locale)}`;
+    }
+
+    function updateSingleMeter(raisedUsd, goalUsd, raisedElId, pctElId, leftElId, fillElId, currObj, isLlm = false) {
+      const pct = goalUsd > 0 ? Math.min(100, Math.round((raisedUsd / goalUsd) * 100)) : 0;
+      const leftUsd = Math.max(0, goalUsd - raisedUsd);
+      const raisedStr = formatGoalMoney(raisedUsd, currObj);
+      const goalStr = formatGoalMoney(goalUsd, currObj);
+      const leftStr = formatGoalMoney(leftUsd, currObj);
+
+      $(raisedElId).innerHTML = isLlm && currObj.code === "INR"
+        ? `${raisedStr} <span>of ${goalStr} ($10K)</span>`
+        : `${raisedStr} <span>of ${goalStr}</span>`;
+      $(pctElId).textContent = `${pct}% funded`;
+      $(leftElId).textContent = leftUsd > 0 ? `${leftStr} to go` : "Goal reached!";
+
+      const fill = $(fillElId);
+      if (raisedUsd <= 0 || pct <= 0) {
+        fill.style.width = "0%";
+        fill.classList.remove("has-progress");
+      } else {
+        fill.style.width = `${Math.max(2, pct)}%`;
+        fill.classList.add("has-progress");
+      }
+    }
+
+    function updateGoalsDisplay() {
+      const curr = getActiveCurrency();
+      updateSingleMeter(SUPPORT_CONFIG.PLAY_STORE_RAISED_USD, SUPPORT_CONFIG.PLAY_STORE_GOAL_USD, "playRaisedText", "playPctText", "playLeftText", "playFill", curr, false);
+      updateSingleMeter(SUPPORT_CONFIG.APP_STORE_RAISED_USD, SUPPORT_CONFIG.APP_STORE_GOAL_USD, "appleRaisedText", "applePctText", "appleLeftText", "appleFill", curr, false);
+      updateSingleMeter(SUPPORT_CONFIG.LLM_RAISED_USD, SUPPORT_CONFIG.LLM_GOAL_USD, "llmRaisedText", "llmPctText", "llmLeftText", "llmFill", curr, true);
+    }
+
+    /* ============================================================
+       PRESETS, CURRENCY SWITCHER & PAYPAL REGIONAL BUTTONS
+       ============================================================ */
+    function renderCurrencyButtons() {
+      document.querySelectorAll(".curr-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.curr === state.globalCurrency);
+      });
+    }
+
+    function renderPresets() {
+      const curr = getActiveCurrency();
+      currencySymbol.textContent = curr.symbol;
+      clearAmtBtn.textContent = `Any ${curr.symbol}`;
+      presetGroup.innerHTML = "";
+      curr.presets.forEach(val => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "preset-btn";
+        btn.dataset.amt = String(val);
+        btn.textContent = val >= 1000 && curr.code === "INR" ? `₹${val / 1000}K` : `${curr.symbol}${val}`;
+        btn.addEventListener("click", () => {
+          amountInput.value = String(val);
+          bounceMascot(false);
+          updateAllPaymentOutputs();
+        });
+        presetGroup.appendChild(btn);
+      });
+    }
+
+    function renderPaypalRegionalGrid() {
+      const grid = $("paypalQuickGrid");
+      const r = state.regionCode;
+      let options = [];
+      let heading = "Instant Global PayPal & Cards";
+
+      if (r === "US" || r === "CA") {
+        heading = r === "US" ? "US PayPal, Cards & Bank" : "Canada PayPal, Cards & Bank";
+        options = [
+          { title: "PayPal App", sub: "1-Tap Balance", color: "rgba(0,156,222,0.18)", border: "rgba(56,189,248,0.36)", glyph: "P" },
+          { title: "US Bank / ACH", sub: "Via PayPal", color: "rgba(16,185,129,0.16)", border: "rgba(52,211,153,0.34)", glyph: "$" },
+          { title: "Visa / Mastercard", sub: "Debit & Credit", color: "rgba(99,102,241,0.18)", border: "rgba(129,140,248,0.36)", glyph: "C" },
+          { title: "Apple / Venmo", sub: "In PayPal Checkout", color: "rgba(168,85,247,0.18)", border: "rgba(192,132,252,0.36)", glyph: "A" }
+        ];
+      } else if (r === "EU" || r === "UK") {
+        heading = r === "UK" ? "UK PayPal, Cards & Bank" : "European PayPal, SEPA & Cards";
+        options = [
+          { title: "PayPal App", sub: "Instant Balance", color: "rgba(0,156,222,0.18)", border: "rgba(56,189,248,0.36)", glyph: "P" },
+          { title: r === "UK" ? "UK Faster Pay" : "SEPA Bank", sub: "Via PayPal", color: "rgba(16,185,129,0.16)", border: "rgba(52,211,153,0.34)", glyph: r === "UK" ? "£" : "€" },
+          { title: "EU / UK Cards", sub: "Visa & Mastercard", color: "rgba(99,102,241,0.18)", border: "rgba(129,140,248,0.36)", glyph: "C" },
+          { title: "Apple / GPay", sub: "In PayPal Checkout", color: "rgba(168,85,247,0.18)", border: "rgba(192,132,252,0.36)", glyph: "A" }
+        ];
+      } else {
+        options = [
+          { title: "PayPal Balance", sub: "Instant Global", color: "rgba(0,156,222,0.18)", border: "rgba(56,189,248,0.36)", glyph: "P" },
+          { title: "Debit / Credit", sub: "Visa · Mastercard", color: "rgba(99,102,241,0.18)", border: "rgba(129,140,248,0.36)", glyph: "C" },
+          { title: "Linked Bank", sub: "Via PayPal", color: "rgba(16,185,129,0.16)", border: "rgba(52,211,153,0.34)", glyph: "B" },
+          { title: "Mobile Wallet", sub: "Apple / Card Pay", color: "rgba(168,85,247,0.18)", border: "rgba(192,132,252,0.36)", glyph: "W" }
+        ];
+      }
+
+      $("paypalRegionHeading").textContent = heading;
+      grid.innerHTML = "";
+      options.forEach(opt => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "upi-btn";
+        btn.innerHTML = `
+          <span class="upi-icon" style="background:${opt.color}; border:1px solid ${opt.border}; font-weight:800; font-size:13px; color:#fff;">${opt.glyph}</span>
+          <span class="upi-meta"><span class="upi-name">${opt.title}</span><span class="upi-sub">${opt.sub}</span></span>`;
+        btn.addEventListener("click", openPaypalUrl);
+        grid.appendChild(btn);
+      });
+    }
+
+    /* ============================================================
+       DYNAMIC BOTTOM ALTERNATIVES CARD (STRICT SEPARATION RULES!)
+       - Standalone UPI (?mode=upi): ONLY PayPal at bottom!
+       - Dedicated PayPal/Intl (?mode=paypal/wise/cashfree/kofi/bmc):
+         ONLY international options (Wise, Cashfree, Ko-fi, Buy Me a Coffee, PayPal) — ZERO UPI!
+       - Universal Mode: Clean international quick-access (or PayPal when viewing UPI)
+       ============================================================ */
+    function navigateOrSwitchMode(targetKey) {
+      bounceMascot(false);
+      const meta = METHOD_META[targetKey];
+      const directUrl = meta && SUPPORT_CONFIG[meta.urlKey] ? SUPPORT_CONFIG[meta.urlKey].trim() : "";
+
+      /* If user clicks an international option that already has a live external URL configured, open it OR switch cleanly */
+      if (state.pageMode === "universal") {
+        selectMethod(targetKey, true);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+      }
+
+      /* In dedicated page modes, switch smoothly into that dedicated view AND update URL query cleanly */
+      setPageMode(targetKey, true);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (directUrl && (targetKey === "wise" || targetKey === "cashfree" || targetKey === "kofi" || targetKey === "bmc")) {
+        window.open(directUrl, "_blank", "noopener,noreferrer");
+      }
+    }
+
+    function renderBottomAlternatives() {
+      const card = $("bottomAltCard");
+      const heading = $("bottomAltHeading");
+      const grid = $("bottomAltGrid");
+      grid.innerHTML = "";
+
+      let list = [];
+      if (state.pageMode === "upi") {
+        /* STRICT RULE: Standalone UPI shows ONLY PayPal at the bottom! */
+        heading.textContent = "Prefer PayPal or International Cards?";
+        list = ["paypal"];
+        grid.className = "alt-grid single";
+      } else if (state.pageMode !== "universal") {
+        /* STRICT RULE: Dedicated PayPal / Wise / Cashfree / Ko-fi / BMC shows ONLY other international methods — ZERO UPI! */
+        heading.textContent = "Other International Support Options";
+        const allIntl = ["paypal", "wise", "cashfree", "kofi", "bmc"];
+        list = allIntl.filter(k => k !== state.method);
+        grid.className = "alt-grid";
+      } else {
+        /* Universal Mode: show quick-switch for other live/international methods */
+        if (state.method === "upi") {
+          heading.textContent = "Global & International Options";
+          list = ["paypal", "wise", "kofi", "bmc"];
+          grid.className = "alt-grid";
+        } else {
+          heading.textContent = "More International Support Options";
+          list = ["paypal", "wise", "cashfree", "kofi", "bmc"].filter(k => k !== state.method);
+          grid.className = "alt-grid";
+        }
+      }
+
+      card.style.display = list.length ? "block" : "none";
+
+      list.forEach(key => {
+        const meta = METHOD_META[key];
+        const live = isMethodLive(key);
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "alt-item";
+        btn.innerHTML = `
+          <div class="alt-item-l">
+            <span class="alt-item-ico">${BRAND_ICONS[key]}</span>
+            <div>
+              <div class="alt-item-name">${meta.name}</div>
+              <div class="alt-item-sub">${meta.sub}</div>
+            </div>
+          </div>
+          <span class="alt-pill ${live ? "live" : "soon"}">${live ? "Live" : "Soon"}</span>`;
+        btn.addEventListener("click", () => navigateOrSwitchMode(key));
+        grid.appendChild(btn);
+      });
+    }
+
+    /* ============================================================
+       PAYMENT LINK BUILDERS (PAYPAL + UPI + PLACEHOLDERS)
+       ============================================================ */
+    function getCleanAmount() {
+      const val = parseFloat(amountInput.value);
+      if (isNaN(val) || val <= 0) return "";
+      return Number.isInteger(val) ? String(val) : val.toFixed(2);
+    }
+
+    function getCleanNote() {
+      const raw = (noteInput.value || "").trim().replace(/[&#?=/\\]/g, "");
+      return raw || SUPPORT_CONFIG.DEFAULT_NOTE;
+    }
+
+    function buildPaypalUrl() {
+      const base = SUPPORT_CONFIG.PAYPAL_URL.replace(/\/+$/, "");
+      const amt = getCleanAmount();
+      const curr = state.globalCurrency || "USD";
+      return amt ? `${base}/${amt}${curr}` : base;
+    }
+
+    function openPaypalUrl() {
+      bounceMascot(false);
+      const url = buildPaypalUrl();
+      window.open(url, "_blank", "noopener,noreferrer");
+      showToast("Opening official PayPal (@SiddiqX7)...");
+    }
+
+    function buildUpiQuery() {
+      const params = new URLSearchParams();
+      params.set("pa", SUPPORT_CONFIG.UPI_ID);
+      params.set("pn", SUPPORT_CONFIG.PAYEE_NAME);
+      const amt = getCleanAmount();
+      if (amt) params.set("am", amt);
+      params.set("cu", "INR");
+      params.set("tn", getCleanNote());
+      return params.toString().replace(/\+/g, "%20");
+    }
+
+    function drawQrToCanvas(canvas, matrix, quietModules = 3) {
+      const ctx = canvas.getContext("2d");
+      const n = matrix.length;
+      const total = n + quietModules * 2;
+      const size = canvas.width;
+      const cell = size / total;
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, size, size);
+      ctx.fillStyle = "#090d16";
+      for (let r = 0; r < n; r++) {
+        for (let c = 0; c < n; c++) {
+          if (matrix[r][c]) {
+            const x = Math.floor((c + quietModules) * cell);
+            const y = Math.floor((r + quietModules) * cell);
+            ctx.fillRect(x, y, Math.ceil((c + quietModules + 1) * cell) - x, Math.ceil((r + quietModules + 1) * cell) - y);
+          }
+        }
+      }
+    }
+
+    function syncPlaceholderMethod(key, url, label) {
+      const pill = $(`${key}StatusPill`);
+      const btn = $(`${key}ActionBtn`);
+      const desc = $(`${key}Desc`);
+      const fallback = $(`${key}FallbackRow`);
+      const curr = getActiveCurrency();
+      const amt = getCleanAmount();
+
+      if (url && url.trim()) {
+        pill.textContent = "LIVE NOW";
+        pill.style.color = "#34d399";
+        pill.style.background = "rgba(16,185,129,0.14)";
+        pill.style.borderColor = "rgba(16,185,129,0.35)";
+        btn.style.display = "flex";
+        btn.textContent = amt ? `Continue to ${label} (${curr.symbol}${amt} ${curr.code})` : `Continue to ${label}`;
+        btn.onclick = () => { bounceMascot(false); window.open(url.trim(), "_blank", "noopener,noreferrer"); };
+        desc.textContent = `Direct ${label} support is live! Tap below to open Siddiq's official ${label} page.`;
+        fallback.style.display = "none";
+      } else {
+        btn.style.display = "none";
+        fallback.style.display = "grid";
+      }
+    }
+
+    function updateAllPaymentOutputs() {
+      const amt = getCleanAmount();
+      document.querySelectorAll(".preset-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.amt === amt);
+      });
+
+      const ppUrl = buildPaypalUrl();
+      const ppShort = ppUrl.replace(/^https?:\/\//, "");
+      const ppCurr = CURRENCIES[state.globalCurrency] || CURRENCIES.USD;
+      $("paypalDirectHandle").href = ppUrl;
+      $("paypalHandleText").textContent = ppShort;
+      $("paypalAmountBadge").textContent = amt ? `${ppCurr.symbol}${amt} ${ppCurr.code}` : `Any · ${ppCurr.code}`;
+      $("paypalPrimaryLabel").textContent = amt
+        ? `Continue to PayPal (${ppCurr.symbol}${amt} ${ppCurr.code})`
+        : `Continue to PayPal (${SUPPORT_CONFIG.PAYPAL_HANDLE})`;
+
+      if (state.method === "upi") {
+        qrAmountBadge.textContent = amt ? `₹${amt} · Live QR` : "Any Amount · Live QR";
+        anyUpiLabel.textContent = amt ? `Open Any Installed UPI App (₹${amt})` : "Open Any Installed UPI App";
+        const uri = "upi://pay?" + buildUpiQuery();
+        state.currentQrMatrix = QREngine.encode(uri);
+        drawQrToCanvas(qrCanvas, state.currentQrMatrix, 3);
+      }
+
+      syncPlaceholderMethod("wise", SUPPORT_CONFIG.WISE_URL, "Wise");
+      syncPlaceholderMethod("cashfree", SUPPORT_CONFIG.CASHFREE_URL, "Cashfree");
+      syncPlaceholderMethod("kofi", SUPPORT_CONFIG.KOFI_URL, "Ko-fi");
+      syncPlaceholderMethod("bmc", SUPPORT_CONFIG.BMC_URL, "Buy Me a Coffee");
+    }
+
+    /* ============================================================
+       PAGE MODE CONTROLLER (UNIVERSAL VS STANDALONE DEDICATED PAGES)
+       ============================================================ */
+    function setPageMode(mode, updateUrl = false) {
+      const validDedicated = ["upi", "paypal", "wise", "cashfree", "kofi", "bmc"];
+      state.pageMode = validDedicated.includes(mode) ? mode : "universal";
+
+      const isUniversal = state.pageMode === "universal";
+      $("universalSwitcherCard").style.display = isUniversal ? "block" : "none";
+
+      const dedBanner = $("dedicatedBanner");
+      if (!isUniversal) {
+        const meta = METHOD_META[state.pageMode];
+        dedBanner.className = "dedicated-banner show" + (state.pageMode === "upi" ? " upi-theme" : "");
+        $("dedicatedBannerIcon").innerHTML = BRAND_ICONS[state.pageMode];
+        $("dedicatedBannerTitle").textContent = state.pageMode === "upi"
+          ? "India UPI — Instant Support"
+          : `${meta.name} — Dedicated Support`;
+        $("dedicatedBannerSub").textContent = state.pageMode === "upi"
+          ? "0% fee direct INR bank transfer via GPay, PhonePe & Paytm"
+          : `Official ${meta.name} international checkout for Siddiq & NEXA-OnyX`;
+      } else {
+        dedBanner.className = "dedicated-banner";
+      }
+
+      if (updateUrl && window.history && window.history.replaceState) {
+        try {
+          const u = new URL(window.location.href);
+          u.searchParams.set("mode", state.pageMode);
+          u.searchParams.delete("method");
+          window.history.replaceState({}, "", u.toString());
+        } catch (e) {}
+      }
+
+      if (isUniversal) {
+        const auto = state.isIndiaVisitor ? "upi" : "paypal";
+        selectMethod(auto, false);
+      } else {
+        selectMethod(state.pageMode, true);
+      }
+    }
+
+    function selectMethod(methodKey, isUserAction = true) {
+      const valid = ["paypal", "upi", "wise", "cashfree", "kofi", "bmc"];
+      if (!valid.includes(methodKey)) methodKey = state.isIndiaVisitor ? "upi" : "paypal";
+      if (isUserAction) userManuallyPickedMethod = true;
+
+      const prevMethod = state.method;
+      state.method = methodKey;
+
+      renderUniversalMethodGrid();
+
+      document.querySelectorAll(".method-panel").forEach(p => p.classList.remove("active"));
+      const activePanel = $(`panel-${methodKey}`);
+      if (activePanel) activePanel.classList.add("active");
+
+      const isUpi = methodKey === "upi";
+      currencySwitcherWrap.style.display = isUpi ? "none" : "flex";
+      inrLockBadge.style.display = isUpi ? "inline-flex" : "none";
+
+      const curr = getActiveCurrency();
+      if ((prevMethod === "upi") !== isUpi || !amountInput.value) {
+        amountInput.value = String(curr.defaultAmt);
+      }
+
+      const badge = $("topModeBadge");
+      badge.className = "mode-verified-tag";
+      if (methodKey === "upi") {
+        badge.textContent = "0% Fee · Direct UPI";
+        $("footerShieldText").textContent = "100% Direct Bank-to-Bank UPI";
+      } else if (methodKey === "paypal") {
+        badge.textContent = "Live · Global PayPal";
+        badge.classList.add("sky");
+        $("footerShieldText").textContent = "100% Official PayPal (@SiddiqX7)";
+      } else {
+        const live = isMethodLive(methodKey);
+        badge.textContent = live ? `Live · ${METHOD_META[methodKey].name}` : "Activating Soon";
+        if (!live) badge.classList.add("amber");
+        $("footerShieldText").textContent = "100% Direct & Secure Global Support";
+      }
+
+      renderCurrencyButtons();
+      renderPresets();
+      updateGoalsDisplay();
+      updateAllPaymentOutputs();
+      renderBottomAlternatives();
+    }
+
+    /* ============================================================
+       UPI LAUNCHER, BRANDED PNG EXPORT & SHARE (100% INTACT)
+       ============================================================ */
+    function buildBrandedQrBlob() {
+      return new Promise(resolve => {
+        const W = 1080, H = 1320;
+        const c = document.createElement("canvas");
+        c.width = W; c.height = H;
+        const ctx = c.getContext("2d");
+
+        ctx.fillStyle = "#ffffff";
+        ctx.fillRect(0, 0, W, H);
+        ctx.fillStyle = "#0f172a";
+        ctx.font = "700 44px -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif";
+        ctx.textAlign = "center";
+        ctx.fillText("Support Siddiq — NEXA-OnyX AI", W / 2, 108);
+
+        const amt = getCleanAmount();
+        ctx.fillStyle = "#4f46e5";
+        ctx.font = "700 36px -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif";
+        ctx.fillText(amt ? `UPI Payment · ₹${amt}` : "UPI Payment · Any Amount", W / 2, 166);
+
+        const qrSize = 820, qrX = (W - qrSize) / 2, qrY = 220;
+        const n = state.currentQrMatrix.length, cell = qrSize / n;
+        ctx.fillStyle = "#000000";
+        for (let r = 0; r < n; r++) {
+          for (let col = 0; col < n; col++) {
+            if (state.currentQrMatrix[r][col]) {
+              const x = Math.floor(qrX + col * cell), y = Math.floor(qrY + r * cell);
+              ctx.fillRect(x, y, Math.ceil(qrX + (col + 1) * cell) - x, Math.ceil(qrY + (r + 1) * cell) - y);
+            }
+          }
+        }
+        ctx.fillStyle = "#0f172a";
+        ctx.font = "700 34px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace";
+        ctx.fillText(SUPPORT_CONFIG.UPI_ID, W / 2, 1135);
+        ctx.fillStyle = "#64748b";
+        ctx.font = "500 28px -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif";
+        ctx.fillText("Scan with Google Pay · PhonePe · Paytm · Navi", W / 2, 1200);
+        c.toBlob(blob => resolve(blob), "image/png");
+      });
+    }
+
+    async function downloadQrPng() {
+      bounceMascot(false);
+      const blob = await buildBrandedQrBlob();
+      const amt = getCleanAmount() || "any";
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = `siddiq-upi-qr-${amt}.png`;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1500);
+      showToast("QR image saved! Open GPay/PhonePe -> Upload from gallery.");
+    }
+
+    async function shareQrToApp() {
+      bounceMascot(false);
+      try {
+        const blob = await buildBrandedQrBlob();
+        const amt = getCleanAmount() || "any";
+        const file = new File([blob], `siddiq-upi-qr-${amt}.png`, { type: "image/png" });
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+          await navigator.share({ files: [file], title: "UPI Payment QR — Support Siddiq", text: `UPI ID: ${SUPPORT_CONFIG.UPI_ID}` });
+          return;
+        }
+      } catch (err) {
+        if (err && err.name === "AbortError") return;
+      }
+      await downloadQrPng();
+    }
+
+    const ANDROID_PACKAGES = {
+      gpay: "com.google.android.apps.nbu.paisa.user",
+      phonepe: "com.phonepe.app",
+      paytm: "net.one97.paytm",
+      navi: "com.naviapp"
+    };
+    const APP_SCHEMES = {
+      gpay: "tez://upi/pay?", phonepe: "phonepe://pay?", paytm: "paytmmp://pay?", navi: "upi://pay?", any: "upi://pay?"
+    };
+
+    function launchUpiApp(appKey) {
+      bounceMascot(false);
+      const ua = navigator.userAgent || "";
+      const isAndroid = /Android/i.test(ua), isIOS = /iPhone|iPad|iPod/i.test(ua);
+      const query = buildUpiQuery();
+      if (!isAndroid && !isIOS) {
+        $("qrSection").scrollIntoView({ behavior: "smooth", block: "center" });
+        showToast("On desktop: scan the QR code below with your phone's UPI app.");
+        return;
+      }
+      let targetUrl = "upi://pay?" + query;
+      if (isAndroid && appKey !== "any" && ANDROID_PACKAGES[appKey]) {
+        targetUrl = `intent://pay?${query}#Intent;scheme=upi;package=${ANDROID_PACKAGES[appKey]};end`;
+      } else if (isIOS && APP_SCHEMES[appKey]) {
+        targetUrl = APP_SCHEMES[appKey] + query;
+      }
+      window.location.href = targetUrl;
+      setTimeout(() => {
+        if (!document.hidden) showToast("App didn't open? Tap 'Share QR to App' or 'Save QR PNG' below.");
+      }, 1800);
+    }
+
+    async function copyText(text, btnEl, textEl, origLabel, toastMsg) {
+      bounceMascot(false);
+      try { await navigator.clipboard.writeText(text); }
+      catch {
+        const ta = document.createElement("textarea");
+        ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove();
+      }
+      btnEl.classList.add("copied");
+      textEl.textContent = "Copied!";
+      showToast(toastMsg);
+      setTimeout(() => { btnEl.classList.remove("copied"); textEl.textContent = origLabel; }, 2000);
+    }
+
+    let noteExIdx = Math.floor(Math.random() * NOTE_EXAMPLES.length);
+    function cycleNotePlaceholder() {
+      if (!noteInput.value) {
+        noteInput.placeholder = `Optional note (e.g. ${NOTE_EXAMPLES[noteExIdx]})`;
+        noteExIdx = (noteExIdx + 1) % NOTE_EXAMPLES.length;
+      }
+    }
+
+    /* ============================================================
+       EVENT LISTENERS & BOOT
+       ============================================================ */
+
+    $("upiWarnStayBtn").addEventListener("click", () => {
+      $("upiWarnModal").classList.remove("open");
+      if (state.method !== "paypal") selectMethod("paypal", true);
+    });
+    $("upiWarnProceedBtn").addEventListener("click", () => {
+      state.upiWarnConfirmed = true;
+      $("upiWarnModal").classList.remove("open");
+      selectMethod("upi", true);
+    });
+    $("upiWarnModal").addEventListener("click", e => {
+      if (e.target === $("upiWarnModal")) $("upiWarnModal").classList.remove("open");
+    });
+
+    document.querySelectorAll("[data-switch]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        if (state.pageMode === "universal") selectMethod(btn.dataset.switch, true);
+        else setPageMode(btn.dataset.switch, true);
+      });
+    });
+
+    document.querySelectorAll(".curr-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        userManuallyPickedCurrency = true;
+        state.globalCurrency = btn.dataset.curr;
+        const curr = CURRENCIES[state.globalCurrency];
+        amountInput.value = String(curr.defaultAmt);
+        renderCurrencyButtons();
+        renderPresets();
+        updateGoalsDisplay();
+        updateAllPaymentOutputs();
+        showToast(`Currency switched to ${curr.code} (${curr.symbol})`);
+      });
+    });
+
+    amountInput.addEventListener("input", updateAllPaymentOutputs);
+    noteInput.addEventListener("input", updateAllPaymentOutputs);
+
+    clearAmtBtn.addEventListener("click", () => {
+      amountInput.value = "";
+      updateAllPaymentOutputs();
+      showToast(state.method === "upi"
+        ? "QR updated — type any amount inside your UPI app."
+        : "Set to custom — type any amount on PayPal.");
+    });
+
+    $("paypalPrimaryBtn").addEventListener("click", openPaypalUrl);
+    $("openPaypalNewTabBtn").addEventListener("click", openPaypalUrl);
+
+    $("copyPaypalBtn").addEventListener("click", () => {
+      const url = buildPaypalUrl();
+      copyText(url, $("copyPaypalBtn"), $("copyPaypalText"), "Copy Link", `Copied ${url}`);
+    });
+
+    $("sharePaypalBtn").addEventListener("click", async () => {
+      const url = buildPaypalUrl();
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: "Support Siddiq & NEXA-OnyX via PayPal", text: "Support Siddiq's AI app NEXA-OnyX:", url });
+          return;
+        } catch (e) { if (e && e.name === "AbortError") return; }
+      }
+      copyText(url, $("copyPaypalBtn"), $("copyPaypalText"), "Copy Link", "Link copied — ready to share!");
+    });
+
+    document.querySelectorAll("[data-app]").forEach(btn => {
+      btn.addEventListener("click", () => launchUpiApp(btn.dataset.app));
+    });
+
+    copyUpiBtn.addEventListener("click", () => {
+      copyText(SUPPORT_CONFIG.UPI_ID, copyUpiBtn, copyBtnText, "Copy ID", `Copied ${SUPPORT_CONFIG.UPI_ID}`);
+    });
+
+    shareQrBtn.addEventListener("click", shareQrToApp);
+    saveQrBtn.addEventListener("click", downloadQrPng);
+
+
+    /* Cute Red Shining Exit Button — Tap Ripple + Multi-Environment Working Close */
+    (function setupCuteExitButton() {
+      const exitBtn = $("cuteExitBtn");
+      const closedScreen = $("exitClosedScreen");
+      const reopenBtn = $("reopenPageBtn");
+      if (!exitBtn) return;
+
+      function tryClosePage() {
+        /* 1. If inside an iframe / embedded modal (e.g. NEXA-OnyX), notify parent to close immediately */
+        try {
+          if (window.parent && window.parent !== window) {
+            window.parent.postMessage({ type: "NEXA_SUPPORT_CLOSE", action: "close", source: "support-hub" }, "*");
+            window.parent.postMessage("close", "*");
+          }
+        } catch (e) {}
+
+        /* 2. Native WebView / mobile wrapper close bridges if present */
+        try {
+          if (window.Android && typeof window.Android.close === "function") window.Android.close();
+          if (window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.close) {
+            window.webkit.messageHandlers.close.postMessage("close");
+          }
+        } catch (e) {}
+
+        /* 3. Standard browser tab / popup close */
+        try { window.open("", "_self"); } catch (e) {}
+        try { window.close(); } catch (e) {}
+        try { self.close(); } catch (e) {}
+
+        /* 4. If browser blocked window.close(), navigate back if history exists, otherwise show clean closed screen */
+        setTimeout(() => {
+          if (document.hidden) return;
+          if (window.history.length > 1 && document.referrer) {
+            window.history.back();
+            setTimeout(() => {
+              if (!document.hidden && closedScreen) closedScreen.classList.add("open");
+            }, 350);
+          } else if (closedScreen) {
+            closedScreen.classList.add("open");
+          }
+        }, 260);
+      }
+
+      exitBtn.addEventListener("click", e => {
+        /* Soft haptic tap feedback on supported mobile devices */
+        try { if (navigator.vibrate) navigator.vibrate(22); } catch (err) {}
+
+        /* Shining tap ripple burst */
+        const rect = exitBtn.getBoundingClientRect();
+        const ripple = document.createElement("span");
+        const size = Math.max(rect.width, rect.height);
+        ripple.className = "exit-tap-ripple";
+        ripple.style.width = ripple.style.height = `${size}px`;
+        ripple.style.left = `${(e.clientX ? e.clientX - rect.left : rect.width / 2) - size / 2}px`;
+        ripple.style.top = `${(e.clientY ? e.clientY - rect.top : rect.height / 2) - size / 2}px`;
+        exitBtn.appendChild(ripple);
+        exitBtn.classList.add("tapped");
+        setTimeout(() => { ripple.remove(); exitBtn.classList.remove("tapped"); }, 460);
+
+        /* Smooth exit animation then close */
+        document.body.classList.add("page-closing");
+        setTimeout(tryClosePage, 220);
+      });
+
+      if (reopenBtn && closedScreen) {
+        reopenBtn.addEventListener("click", () => {
+          closedScreen.classList.remove("open");
+          document.body.classList.remove("page-closing");
+        });
+      }
+    })();
+
+    (function boot() {
+      $("upiIdDisplay").textContent = SUPPORT_CONFIG.UPI_ID;
+      $("qrCaption").textContent = `${SUPPORT_CONFIG.PAYEE_NAME} · ${SUPPORT_CONFIG.UPI_ID}`;
+
+      cycleNotePlaceholder();
+      setInterval(cycleNotePlaceholder, 5500);
+
+      const tzGeo = detectByTimezoneAndLocale();
+      applyGeoResult(tzGeo);
+
+      const params = new URLSearchParams(window.location.search);
+      const rawMode = (params.get("mode") || params.get("method") || "universal").toLowerCase().trim();
+      setPageMode(rawMode, false);
+
+      tryLiveIpRefine();
+    })();
+  </script>
+</body>
+</html>
